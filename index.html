@@ -4,143 +4,58 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>Muhammad Iqbal Firdaus Nuzula, S.Tr.Kom., M.Kom. | Curriculum Vitae</title>
-  <meta name="description" content="Curriculum vitae Muhammad Iqbal Firdaus Nuzula, S.Tr.Kom., M.Kom., pengembang sistem informasi kepegawaian. Magister Teknik Informatika ITS.">
+  <title>Muhammad Iqbal Firdaus Nuzula, S.Tr.Kom., M.Kom. | CV</title>
+  <meta name="description" content="Curriculum vitae Muhammad Iqbal Firdaus Nuzula, S.Tr.Kom., M.Kom. Pengembang sistem informasi, Magister Teknik Informatika ITS.">
   <meta property="og:title" content="Muhammad Iqbal Firdaus Nuzula, S.Tr.Kom., M.Kom.">
-  <meta property="og:description" content="Pengembang sistem informasi kepegawaian. Magister Teknik Informatika ITS.">
+  <meta property="og:description" content="Pengembang Sistem Informasi | Pengolah Data dan Informasi | PHP & MySQL Developer">
   <meta property="og:type" content="profile">
-  <meta property="og:image" content="https://github.com/muhiqbalfn.png?size=400">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D1F3C'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='24' font-weight='800' fill='%23C9A24A' text-anchor='middle'%3EMI%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213D'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23C9A86A' text-anchor='middle'%3EMI%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --navy:    #0D1F3C;
-      --kertas:  #E8ECF1;
-      --lembar:  #FFFFFF;
-      --tinta:   #172235;
-      --redup:   #5A6679;
-      --garis:   #DCE2EA;
-      --samping: #F3F6F9;
-      --emas:    #C9A24A;
-      --tautan:  #1F4E8C;
-      --huruf: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      --latar:     #EDF0F4;
+      --lembar:    #FFFFFF;
+      --navy:      #14213D;
+      --tinta:     #1F2937;
+      --redup:     #64748B;
+      --garis:     #E2E6EC;
+      --tipis:     #F6F7F9;
+      --emas:      #B08D57;
+      --emas-teks: #85662F;
+      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --sans:  "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
     }
 
     * { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
-      background: var(--kertas);
+      background: var(--latar);
       color: var(--tinta);
-      font-family: var(--huruf);
+      font-family: var(--sans);
       font-size: 15px;
       line-height: 1.65;
     }
-    a { color: var(--tautan); text-decoration: none; }
-    a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    a:focus-visible, button:focus-visible { outline: 3px solid var(--emas); outline-offset: 3px; border-radius: 4px; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--navy); text-decoration: underline; text-decoration-color: var(--emas); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--emas); outline-offset: 3px; border-radius: 3px; }
 
-    .lembar {
-      max-width: 1060px;
-      margin: 40px auto;
-      background: var(--lembar);
-      box-shadow: 0 1px 2px rgba(13, 31, 60, .06), 0 12px 40px rgba(13, 31, 60, .10);
-      overflow: hidden;
-    }
-
-    /* =========================== KEPALA =========================== */
-    .kepala {
-      position: relative;
-      background-color: var(--navy);
-      background-image: radial-gradient(rgba(255, 255, 255, .08) 1px, transparent 1px);
-      background-size: 18px 18px;
-      color: #FFFFFF;
-      padding: 48px 56px 40px;
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 36px;
-      align-items: center;
-    }
-    .kepala::after {
-      content: "";
-      position: absolute;
-      left: 0; right: 0; bottom: 0;
-      height: 4px;
-      background: var(--emas);
-    }
-    .foto {
-      width: 148px; height: 148px;
-      border-radius: 50%;
-      padding: 4px;
-      background: var(--emas);
-      position: relative;
-    }
-    .foto img, .foto .monogram {
-      width: 100%; height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      display: block;
-      border: 4px solid var(--navy);
-    }
-    .foto .monogram {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      background: #1A3360;
-      color: var(--emas);
-      font-weight: 800;
-      font-size: 44px;
-      letter-spacing: .02em;
-    }
-    .foto.tanpa-foto img { display: none; }
-    .foto.tanpa-foto .monogram { display: flex; }
-
-    .nama {
-      margin: 0;
-      font-weight: 800;
-      font-size: clamp(2rem, 4.4vw, 3.15rem);
-      line-height: 1.05;
-      letter-spacing: -0.02em;
-    }
-    .gelar {
-      margin: 8px 0 0;
-      font-weight: 600;
-      font-size: 1.15rem;
-      color: var(--emas);
-    }
-    .peran {
-      margin: 14px 0 0;
-      font-size: 1.02rem;
-      color: rgba(255, 255, 255, .86);
-    }
-    .kontak {
-      list-style: none;
-      margin: 20px 0 0;
-      padding: 18px 0 0;
-      border-top: 1px solid rgba(255, 255, 255, .16);
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 28px;
-      font-size: .93rem;
-    }
-    .kontak li { display: flex; align-items: center; gap: 9px; }
-    .kontak svg { width: 16px; height: 16px; flex: none; color: var(--emas); }
-    .kontak a, .kontak span { color: #FFFFFF; }
+    /* ======================= BILAH ATAS ======================= */
     .bilah {
-      max-width: 1060px;
-      margin: 28px auto -24px;
+      max-width: 900px;
+      margin: 28px auto 14px;
       display: flex;
       justify-content: flex-end;
     }
-    .tombol-pdf {
-      font: 600 .85rem var(--huruf);
-      color: var(--navy);
-      background: var(--emas);
-      border: 0;
+    .tombol {
+      font: 600 .84rem var(--sans);
+      color: #F3E9D6;
+      background: var(--navy);
+      border: 1px solid var(--navy);
       border-radius: 6px;
       padding: 9px 16px;
       cursor: pointer;
@@ -148,384 +63,358 @@
       align-items: center;
       gap: 8px;
     }
-    .tombol-pdf:hover { background: #D8B562; }
-    .tombol-pdf svg { width: 16px; height: 16px; }
+    .tombol:hover { background: #1D2F55; }
+    .tombol svg { width: 16px; height: 16px; color: var(--emas); }
 
-    /* =========================== ISI =========================== */
-    .isi {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 330px;
-    }
-    .utama { padding: 44px 48px 52px 56px; }
-    .samping {
-      background: var(--samping);
-      border-left: 1px solid var(--garis);
-      padding: 44px 36px 52px;
+    /* ======================= LEMBAR ======================= */
+    .lembar {
+      max-width: 900px;
+      margin: 0 auto 48px;
+      background: var(--lembar);
+      padding: 60px 72px 56px;
+      border-top: 6px solid var(--navy);
+      box-shadow: 0 1px 2px rgba(20, 33, 61, .06), 0 18px 48px rgba(20, 33, 61, .10);
     }
 
-    .bagian + .bagian { margin-top: 38px; }
-    .judul-bagian {
+    /* ======================= KEPALA ======================= */
+    .kepala { padding-bottom: 26px; position: relative; border-bottom: 2px solid var(--navy); }
+    .kepala::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: -6px;
+      height: 1px;
+      background: var(--emas);
+    }
+    .nama {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: clamp(2.3rem, 5.4vw, 3.35rem);
+      line-height: 1.04;
+      letter-spacing: .005em;
+      color: var(--navy);
+    }
+    .gelar {
+      margin: 4px 0 0;
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: 1.3rem;
+      color: var(--emas-teks);
+    }
+    .baris {
+      margin: 12px 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 0;
+    }
+    .baris > * { display: inline-flex; align-items: center; gap: 7px; }
+    .baris > * + *::before {
+      content: "|";
+      color: var(--emas);
+      margin: 0 12px;
+      font-weight: 400;
+    }
+    .jabatan-utama { font-weight: 600; font-size: 1.02rem; color: var(--tinta); }
+    .kontak { color: var(--redup); font-size: .93rem; margin-top: 8px; }
+    .kontak svg { width: 15px; height: 15px; color: var(--emas); flex: none; }
+
+    /* ======================= BAGIAN ======================= */
+    .bagian { margin-top: 36px; }
+    .judul {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       margin: 0 0 18px;
-      font-size: 1.08rem;
+      font-size: .8rem;
       font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
       color: var(--navy);
-      letter-spacing: -0.005em;
     }
-    .judul-bagian::after {
+    .judul::before {
       content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--garis);
+      width: 8px; height: 8px;
+      background: var(--emas);
+      transform: rotate(45deg);
+      flex: none;
     }
-    .bagian p { margin: 0; }
-    .profil { color: #2C3A50; max-width: 68ch; }
+    .judul::after { content: ""; flex: 1; height: 1px; background: var(--garis); }
 
-    /* Pengalaman */
-    .kerja-kepala {
+    .ringkasan { margin: 0; color: #334155; text-align: justify; hyphens: auto; }
+
+    /* Entri pengalaman & pendidikan */
+    .entri + .entri { margin-top: 24px; padding-top: 22px; border-top: 1px dashed var(--garis); }
+    .entri h3 { margin: 0; font-size: 1.06rem; font-weight: 700; color: var(--navy); line-height: 1.4; }
+    .organisasi { margin: 2px 0 0; font-weight: 600; font-size: .95rem; color: var(--emas-teks); }
+    .meta {
+      margin-top: 4px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: baseline;
-      gap: 4px 16px;
+      gap: 2px 16px;
+      font-size: .88rem;
     }
-    .kerja-kepala h3 { margin: 0; font-size: 1.08rem; font-weight: 700; line-height: 1.35; }
-    .periode {
-      font-size: .86rem;
-      font-weight: 600;
-      color: var(--navy);
-      background: var(--samping);
-      border: 1px solid var(--garis);
-      border-radius: 999px;
-      padding: 2px 12px;
-      white-space: nowrap;
-      font-variant-numeric: tabular-nums;
-    }
-    .instansi { margin: 2px 0 0; color: var(--redup); }
+    .meta .waktu { font-weight: 600; color: var(--tinta); font-variant-numeric: tabular-nums; }
+    .meta .lokasi { color: var(--redup); display: inline-flex; align-items: center; gap: 6px; }
+    .meta svg { width: 13px; height: 13px; color: var(--emas); }
 
-    /* Jalur jabatan: urutan waktu yang sebenarnya, kiri ke kanan */
-    .jalur {
-      list-style: none;
-      margin: 24px 0 22px;
-      padding: 0;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-    }
-    .jalur li { position: relative; padding: 26px 14px 0 0; }
-    .jalur li::before {
+    .poin { list-style: none; margin: 10px 0 0; padding: 0; }
+    .poin li { position: relative; padding-left: 20px; margin-top: 6px; color: #334155; }
+    .poin li::before {
       content: "";
       position: absolute;
-      top: 7px; left: 0; right: 0;
-      height: 2px;
-      background: var(--garis);
+      left: 3px; top: .62em;
+      width: 6px; height: 6px;
+      background: var(--emas);
+      transform: rotate(45deg);
     }
-    .jalur li:last-child::before { right: auto; width: 16px; }
-    .jalur li::after {
-      content: "";
-      position: absolute;
-      top: 0; left: 0;
-      width: 16px; height: 16px;
-      border-radius: 50%;
-      background: var(--lembar);
-      border: 3px solid var(--navy);
+
+    /* Keahlian */
+    .keahlian { display: grid; grid-template-columns: 13rem 1fr; gap: 14px 20px; align-items: start; }
+    .keahlian dt {
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--redup);
+      padding-top: 5px;
     }
-    .jalur li.kini::after { background: var(--emas); border-color: var(--emas); box-shadow: 0 0 0 4px rgba(201, 162, 74, .22); }
-    .jalur .tahun { display: block; font-weight: 800; font-size: .95rem; color: var(--navy); font-variant-numeric: tabular-nums; }
-    .jalur .jabatan { display: block; font-size: .9rem; line-height: 1.4; margin-top: 2px; }
-    .jalur .sejak { display: block; font-size: .8rem; color: var(--redup); margin-top: 2px; }
-
-    .poin { margin: 0; padding-left: 1.1em; }
-    .poin li { margin-top: 7px; padding-left: 2px; }
-    .poin li::marker { color: var(--emas); }
-
-    /* Proyek */
-    .proyek { list-style: none; margin: 0; padding: 0; }
-    .proyek li {
-      padding: 2px 0 2px 18px;
-      border-left: 3px solid var(--garis);
-    }
-    .proyek li + li { margin-top: 20px; }
-    .proyek h3 { margin: 0; font-size: 1rem; font-weight: 700; color: var(--navy); }
-    .proyek p { margin: 4px 0 0; color: #2C3A50; }
-    .teknologi { margin-top: 6px; font-size: .82rem; color: var(--redup); }
-    .teknologi strong { font-weight: 600; color: var(--tinta); }
-
-    /* Kolom samping */
-    .samping .judul-bagian { font-size: 1rem; }
-    .kelompok + .kelompok { margin-top: 16px; }
-    .kelompok h3 { margin: 0 0 8px; font-size: .86rem; font-weight: 700; color: var(--redup); }
-    .label { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-    .label li {
-      font-size: .82rem;
+    .keahlian dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      font-size: .84rem;
       font-weight: 500;
-      line-height: 1.3;
-      background: var(--lembar);
+      color: var(--navy);
+      background: var(--tipis);
       border: 1px solid var(--garis);
-      border-radius: 6px;
-      padding: 5px 10px;
+      border-radius: 4px;
+      padding: 3px 10px;
+      line-height: 1.4;
     }
 
-    .riwayat { list-style: none; margin: 0; padding: 0; }
-    .riwayat li + li { margin-top: 16px; }
-    .riwayat h3 { margin: 0; font-size: .95rem; font-weight: 700; line-height: 1.4; }
-    .riwayat .tempat { margin: 2px 0 0; font-size: .88rem; color: var(--redup); line-height: 1.45; }
-    .riwayat .kapan { margin: 3px 0 0; font-size: .82rem; font-weight: 600; color: var(--navy); }
-
-    .kaki { padding: 0 56px 28px; font-size: .78rem; color: var(--redup); }
-
-    /* =========================== LAYAR KECIL =========================== */
-    @media (max-width: 900px) {
-      .isi { grid-template-columns: 1fr; }
-      .samping { border-left: 0; border-top: 1px solid var(--garis); }
+    /* Pelatihan */
+    .kartu {
+      background: var(--tipis);
+      border-left: 3px solid var(--emas);
+      padding: 14px 18px;
+      border-radius: 0 6px 6px 0;
     }
-    @media (max-width: 640px) {
-      .lembar { margin: 0; box-shadow: none; }
-      .kepala { grid-template-columns: 1fr; gap: 20px; padding: 32px 24px 32px; }
-      .foto { width: 112px; height: 112px; }
-      .foto .monogram { font-size: 34px; }
-      .bilah { margin: 0; padding: 12px 16px; background: var(--kertas); }
-      .kontak { flex-direction: column; gap: 8px; }
-      .utama { padding: 32px 24px 36px; }
-      .samping { padding: 32px 24px 36px; }
-      .kaki { padding: 0 24px 24px; }
-      .jalur { grid-template-columns: 1fr; margin: 20px 0; }
-      .jalur li { padding: 0 0 16px 30px; }
-      .jalur li::before { top: 16px; bottom: 0; left: 7px; right: auto; width: 2px; height: auto; }
-      .jalur li:last-child::before { display: none; }
-      .jalur li:last-child { padding-bottom: 0; }
+    .kartu h3 { margin: 0; font-size: 1rem; font-weight: 700; color: var(--navy); line-height: 1.4; }
+    .kartu .penyelenggara { margin: 3px 0 0; font-weight: 600; font-size: .92rem; color: var(--emas-teks); }
+    .kartu .keterangan { margin: 3px 0 0; font-size: .88rem; color: var(--redup); }
+
+    .kaki { margin: 40px 0 0; font-size: .78rem; color: var(--redup); text-align: center; }
+
+    /* ======================= LAYAR KECIL ======================= */
+    @media (max-width: 720px) {
+      .bilah { margin: 0; padding: 12px 16px; }
+      .lembar { margin: 0; padding: 36px 22px 40px; box-shadow: none; }
+      .baris { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .baris > * + *::before { display: none; }
+      .meta { flex-direction: column; }
+      .keahlian { grid-template-columns: 1fr; gap: 6px; }
+      .keahlian dd { margin-bottom: 10px; }
+      .ringkasan { text-align: left; }
     }
 
-    /* =========================== CETAK / PDF (A4) =========================== */
-    @page { size: A4; margin: 10mm 11mm; }
+    /* ======================= CETAK / PDF (A4) ======================= */
+    @page { size: A4; margin: 13mm 14mm; }
     @media print {
-      html { font-size: 8.6pt; }
-      body { font-size: 1rem; line-height: 1.45; background: #FFFFFF; }
-      .lembar { margin: 0; max-width: none; box-shadow: none; overflow: visible; }
+      html { font-size: 9.4pt; }
+      body { font-size: 1rem; line-height: 1.5; background: #FFFFFF; }
       .tanpa-cetak { display: none !important; }
-      /* Kepala dicetak terang agar tetap terbaca walau "grafis latar" printer dimatikan */
-      .kepala {
-        background: #FFFFFF; color: var(--tinta);
-        padding: 0 0 12px; gap: 16px; border-bottom: 2px solid var(--navy);
-      }
-      .kepala::after { display: none; }
-      .foto { width: 78px; height: 78px; padding: 2px; }
-      .foto img, .foto .monogram { border-width: 2px; border-color: #FFFFFF; }
-      .foto .monogram { font-size: 24px; }
-      .nama { font-size: 21pt; color: var(--navy); }
-      .gelar { font-size: 11pt; margin-top: 3px; color: #8A6A1E; }
-      .peran { color: var(--tinta); margin-top: 5px; font-size: 10pt; }
-      .kontak { margin-top: 8px; padding-top: 6px; border-top-color: var(--garis); gap: 4px 18px; }
-      .kontak a, .kontak span { color: var(--tinta); }
-      .isi { grid-template-columns: minmax(0, 1fr) 62mm; }
-      .utama { padding: 14px 16px 0 0; }
-      .samping { background: #FFFFFF; border-left: 1px solid var(--garis); padding: 14px 0 0 14px; }
-      .bagian + .bagian { margin-top: 14px; }
-      .judul-bagian { margin-bottom: 8px; font-size: 10.5pt; }
-      .jalur { margin: 10px 0 8px; }
-      .jalur li { padding-top: 20px; }
-      .jalur li.kini::after { box-shadow: none; }
-      .poin li { margin-top: 2px; }
-      .proyek li + li { margin-top: 8px; }
-      .label li { padding: 2px 7px; background: #FFFFFF; }
-      .kelompok + .kelompok { margin-top: 8px; }
-      .riwayat li + li { margin-top: 8px; }
-      .periode { background: #FFFFFF; }
-      .proyek li, .riwayat li, .jalur li, .kelompok { break-inside: avoid; }
-      .kaki { display: none; }
+      .lembar { margin: 0; padding: 0; max-width: none; border-top: 0; box-shadow: none; }
+      .nama { font-size: 26pt; }
+      .gelar { font-size: 13pt; }
+      .kepala { padding-bottom: 14px; }
+      .bagian { margin-top: 20px; }
+      .judul { margin-bottom: 10px; break-after: avoid; }
+      .entri + .entri { margin-top: 12px; padding-top: 10px; }
+      .entri, .kartu, .keahlian dt, .keahlian dd { break-inside: avoid; }
+      .utuh { break-inside: avoid; }
+      .poin li { margin-top: 3px; }
+      .keahlian { gap: 8px 16px; }
+      .chip { padding: 1px 8px; }
       * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
 </head>
 <body>
+
   <div class="bilah tanpa-cetak">
-    <button class="tombol-pdf" type="button" onclick="window.print()">
+    <button class="tombol" type="button" onclick="window.print()">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
       Simpan sebagai PDF
     </button>
   </div>
+
   <main class="lembar">
 
-    <!-- ============================ KEPALA ============================ -->
+    <!-- =========================== KEPALA =========================== -->
     <header class="kepala">
-      <!-- Foto diambil dari profil GitHub. Untuk foto formal, unggah foto.jpg ke repository lalu ganti src menjadi "foto.jpg". -->
-      <div class="foto" id="foto">
-        <img src="https://github.com/muhiqbalfn.png?size=400" alt="Foto Muhammad Iqbal Firdaus Nuzula"
-             onerror="document.getElementById('foto').classList.add('tanpa-foto')">
-        <div class="monogram" aria-hidden="true">MI</div>
-      </div>
+      <h1 class="nama">Muhammad Iqbal Firdaus Nuzula</h1>
+      <p class="gelar">S.Tr.Kom., M.Kom.</p>
 
-      <div>
-        <h1 class="nama">Muhammad Iqbal Firdaus Nuzula</h1>
-        <p class="gelar">S.Tr.Kom., M.Kom.</p>
-        <p class="peran">Pengembang sistem informasi kepegawaian dan penilaian kinerja pegawai</p>
+      <p class="baris jabatan-utama">
+        <span>Pengembang Sistem Informasi</span>
+        <span>Pengolah Data dan Informasi</span>
+        <span>PHP &amp; MySQL Developer</span>
+      </p>
 
-        <ul class="kontak">
-          <!-- Nomor ini tampil di internet. Hapus <li> ini jika tidak ingin nomor Anda publik. -->
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-            <a href="https://wa.me/6281515734521">0815-1573-4521</a>
-          </li>
-          <!-- Tambahkan email dengan menghapus tanda komentar di bawah ini:
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
-            <a href="mailto:nama@email.com">nama@email.com</a>
-          </li>
-          -->
-          <li>
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.3 18.3 4.6 18.3 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
-            <a href="https://github.com/muhiqbalfn">github.com/muhiqbalfn</a>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span>Jawa Timur, Indonesia</span>
-          </li>
-        </ul>
-      </div>
+      <p class="baris kontak">
+        <!-- Nomor ini tampil di internet. Hapus <a> ini jika tidak ingin nomor Anda publik. -->
+        <a href="https://wa.me/6281515734521">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          +62 815-1573-4521
+        </a>
+        <!-- Tambahkan email dengan menghapus tanda komentar di bawah ini:
+        <a href="mailto:nama@email.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          nama@email.com
+        </a>
+        -->
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Jawa Timur, Indonesia
+        </span>
+      </p>
+
+      <p class="baris kontak">
+        <!-- Tambahkan LinkedIn dengan menghapus tanda komentar di bawah ini:
+        <a href="https://linkedin.com/in/username">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9h3zM6.5 7.7a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7S12.5 12.7 12.5 14v5h-3V9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7z"/></svg>
+          linkedin.com/in/username
+        </a>
+        -->
+        <a href="https://github.com/muhiqbalfn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.3 18.3 4.6 18.3 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+          github.com/muhiqbalfn
+        </a>
+        <a href="https://muhiqbalfn.github.io">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+          muhiqbalfn.github.io
+        </a>
+      </p>
     </header>
 
-    <div class="isi">
+    <!-- =========================== RINGKASAN =========================== -->
+    <section class="bagian" aria-labelledby="h-ringkasan">
+      <h2 class="judul" id="h-ringkasan">Ringkasan Profesional</h2>
+      <p class="ringkasan">
+        Pengembang sistem informasi dengan gelar Magister Teknik Informatika dari Institut Teknologi Sepuluh Nopember (ITS)
+        dan pengalaman sejak 2020 di Direktorat Sumber Daya Manusia Universitas Negeri Surabaya. Berpengalaman membangun
+        aplikasi kepegawaian dan penilaian kinerja pegawai berbasis PHP (CodeIgniter) dan MySQL, mulai dari menerjemahkan
+        regulasi menjadi aturan perhitungan, merancang basis data dan stored procedure yang terdokumentasi, hingga menyediakan
+        data yang siap dipakai aplikasi lain. Berorientasi pada sistem yang akurat, terdokumentasi, dan mudah digunakan.
+      </p>
+    </section>
 
-      <!-- ============================ KOLOM UTAMA ============================ -->
-      <div class="utama">
+    <!-- =========================== PENGALAMAN =========================== -->
+    <section class="bagian" aria-labelledby="h-pengalaman">
+      <h2 class="judul" id="h-pengalaman">Pengalaman Profesional</h2>
 
-        <section class="bagian" aria-labelledby="h-profil">
-          <h2 class="judul-bagian" id="h-profil">Profil</h2>
-          <p class="profil">
-            Pengembang sistem informasi dengan latar pendidikan Magister Teknik Informatika ITS dan
-            pengalaman sejak 2020 di Direktorat Sumber Daya Manusia Universitas Negeri Surabaya.
-            Berfokus pada aplikasi kepegawaian dan penilaian kinerja pegawai: menerjemahkan regulasi
-            menjadi aturan perhitungan yang tepat, merancang basis data dan stored procedure yang
-            terdokumentasi, serta membangun antarmuka yang mudah digunakan pengelola SDM.
-          </p>
-        </section>
+      <article class="entri">
+        <h3>Pengolah Data dan Informasi</h3>
+        <p class="organisasi">Direktorat Sumber Daya Manusia, Universitas Negeri Surabaya</p>
+        <div class="meta">
+          <!-- Sesuaikan bulan dan tahun terakhir bekerja di UNESA -->
+          <span class="waktu">Februari 2025 – 2026</span>
+          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Surabaya, Indonesia</span>
+        </div>
+        <ul class="poin">
+          <li>Membangun modul penilaian Indikator Kinerja Tambahan (IKT) bagi dosen dan tenaga kependidikan, mencakup capaian kinerja berbasis KPI dengan bobot TUSI dan NON TUSI, perilaku kerja, kepatuhan SKP, kepatuhan LHKASN/LHKPN, serta bebas hukuman disiplin.</li>
+          <li>Merancang lima stored procedure MySQL sebagai sumber data IKT bagi aplikasi lain, dengan kontrak kolom terdokumentasi dan halaman pemantauan yang mendeteksi kolom hilang, kolom bergeser, atau prosedur yang gagal dijalankan.</li>
+          <li>Mengembangkan simulasi dan rekap skor IKT seluruh pegawai yang berhak, lengkap dengan rincian dan alasan setiap skor per pegawai.</li>
+          <li>Menghadirkan pengaturan batas tanggal unggah dokumen SKP dan LHKASN/LHKPN yang dapat diubah langsung dari sistem tanpa mengubah kode program.</li>
+          <li>Mengintegrasikan data kepanitiaan dari API e-office, lengkap dengan verifikasi oleh atasan dan konversi otomatis menjadi poin capaian kinerja.</li>
+        </ul>
+      </article>
 
-        <section class="bagian" aria-labelledby="h-pengalaman">
-          <h2 class="judul-bagian" id="h-pengalaman">Pengalaman kerja</h2>
+      <article class="entri">
+        <h3>Pengolah Data dan Informasi (Sistem Informasi)</h3>
+        <p class="organisasi">Direktorat Sumber Daya Manusia, Universitas Negeri Surabaya</p>
+        <div class="meta">
+          <span class="waktu">Mei 2023 – Januari 2025</span>
+          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Surabaya, Indonesia</span>
+        </div>
+        <!-- Tambahkan atau ganti poin sesuai pekerjaan utama pada periode ini -->
+        <ul class="poin">
+          <li>Mengembangkan dan memelihara aplikasi kepegawaian Direktorat SDM berbasis PHP (CodeIgniter 3) dan MySQL.</li>
+          <li>Mengelola dan mengolah data kepegawaian untuk kebutuhan layanan dan pelaporan Direktorat SDM.</li>
+        </ul>
+      </article>
 
-          <div class="kerja-kepala">
-            <h3>Direktorat Sumber Daya Manusia</h3>
-            <!-- Sesuaikan bulan dan tahun terakhir bekerja di UNESA -->
-            <span class="periode">Nov 2020 – 2026</span>
-          </div>
-          <p class="instansi">Universitas Negeri Surabaya, Surabaya</p>
+      <article class="entri">
+        <h3>Tenaga IT</h3>
+        <p class="organisasi">Direktorat Sumber Daya Manusia, Universitas Negeri Surabaya</p>
+        <div class="meta">
+          <span class="waktu">November 2020 – April 2023</span>
+          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Surabaya, Indonesia</span>
+        </div>
+        <!-- Tambahkan atau ganti poin sesuai pekerjaan utama pada periode ini -->
+        <ul class="poin">
+          <li>Memberikan dukungan teknologi informasi untuk layanan kepegawaian Direktorat SDM.</li>
+        </ul>
+      </article>
+    </section>
 
-          <ol class="jalur" aria-label="Riwayat jabatan dari yang paling awal">
-            <li>
-              <span class="tahun">2020</span>
-              <span class="jabatan">Tenaga IT</span>
-              <span class="sejak">Sejak November 2020</span>
-            </li>
-            <li>
-              <span class="tahun">2023</span>
-              <span class="jabatan">Pengolah Data dan Informasi (Sistem Informasi)</span>
-              <span class="sejak">Sejak Mei 2023</span>
-            </li>
-            <li class="kini">
-              <span class="tahun">2025</span>
-              <span class="jabatan">Pengolah Data dan Informasi</span>
-              <span class="sejak">Sejak Februari 2025</span>
-            </li>
-          </ol>
+    <!-- =========================== PENDIDIKAN =========================== -->
+    <section class="bagian utuh" aria-labelledby="h-pendidikan">
+      <h2 class="judul" id="h-pendidikan">Pendidikan</h2>
 
-          <ul class="poin">
-            <li>Mengembangkan dan memelihara aplikasi kepegawaian Direktorat SDM berbasis PHP (CodeIgniter 3) dan MySQL.</li>
-            <li>Menerjemahkan ketentuan penilaian kinerja dan administrasi kepegawaian menjadi aturan perhitungan di dalam sistem.</li>
-            <li>Merancang dan mengelola basis data kepegawaian, termasuk skema, indeks, dan stored procedure untuk pengolahan data.</li>
-            <li>Menyediakan data kepegawaian yang siap ditarik aplikasi lain, lengkap dengan dokumentasi kolom.</li>
-          </ul>
-        </section>
+      <article class="entri">
+        <h3>Magister Teknik Informatika (M.Kom.)</h3>
+        <p class="organisasi">Institut Teknologi Sepuluh Nopember (ITS)</p>
+        <div class="meta">
+          <span class="waktu">Lulus Agustus 2025</span>
+          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Surabaya, Indonesia</span>
+        </div>
+        <!-- Tambahkan poin, misalnya judul tesis, IPK, atau publikasi:
+        <ul class="poin"><li>Tesis: ...</li></ul>
+        -->
+      </article>
 
-        <section class="bagian" aria-labelledby="h-proyek">
-          <h2 class="judul-bagian" id="h-proyek">Proyek unggulan</h2>
-          <ul class="proyek">
-            <li>
-              <h3>Modul penilaian Indikator Kinerja Tambahan (IKT)</h3>
-              <p>Penilaian lima indikator kinerja bagi dosen dan tenaga kependidikan: capaian kinerja berbasis KPI dengan bobot TUSI dan NON TUSI, perilaku kerja, kepatuhan SKP, kepatuhan LHKASN/LHKPN, serta bebas hukuman disiplin.</p>
-              <div class="teknologi"><strong>Teknologi:</strong> PHP, CodeIgniter 3, MySQL, jQuery</div>
-            </li>
-            <li>
-              <h3>Layanan data IKT lintas aplikasi</h3>
-              <p>Lima stored procedure yang mengembalikan satu baris per pegawai dengan kontrak kolom terdokumentasi, dilengkapi halaman pemantauan yang mendeteksi kolom hilang, kolom bergeser, dan prosedur yang gagal dijalankan.</p>
-              <div class="teknologi"><strong>Teknologi:</strong> MySQL, stored procedure, information_schema</div>
-            </li>
-            <li>
-              <h3>Simulasi dan rekap skor IKT</h3>
-              <p>Rekap skor seluruh pegawai yang berhak beserta rincian per pegawai dan alasan setiap skor, termasuk pengaturan batas tanggal unggah dokumen SKP dan LHKASN/LHKPN langsung dari sistem.</p>
-              <div class="teknologi"><strong>Teknologi:</strong> PHP, Bootstrap 5, DataTables</div>
-            </li>
-            <li>
-              <h3>Integrasi kepanitiaan e-office</h3>
-              <p>Sinkronisasi data kepanitiaan dari API e-office, verifikasi oleh atasan, dan konversi otomatis menjadi poin capaian kinerja pegawai.</p>
-              <div class="teknologi"><strong>Teknologi:</strong> REST API, PHP, MySQL</div>
-            </li>
-          </ul>
-        </section>
+      <article class="entri">
+        <h3>Sarjana Terapan Teknik Informatika (S.Tr.Kom.)</h3>
+        <p class="organisasi">Politeknik Negeri Malang, Jurusan Teknologi Informasi</p>
+        <div class="meta">
+          <!-- Isi tahun lulus D4, contoh: Lulus 2019 -->
+          <span class="waktu">Program Diploma IV</span>
+          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Malang, Indonesia</span>
+        </div>
+      </article>
+    </section>
 
+    <!-- =========================== KEAHLIAN =========================== -->
+    <section class="bagian utuh" aria-labelledby="h-keahlian">
+      <h2 class="judul" id="h-keahlian">Keahlian Teknis</h2>
+      <dl class="keahlian">
+        <dt>Pengembangan Backend</dt>
+        <dd><span class="chip">PHP</span><span class="chip">CodeIgniter 3</span><span class="chip">REST API</span></dd>
+
+        <dt>Pengembangan Frontend</dt>
+        <dd><span class="chip">JavaScript</span><span class="chip">jQuery</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Bootstrap 5</span><span class="chip">DataTables</span></dd>
+
+        <dt>Basis Data</dt>
+        <dd><span class="chip">MySQL</span><span class="chip">MariaDB</span><span class="chip">Stored Procedure</span><span class="chip">Perancangan Skema &amp; Indeks</span></dd>
+
+        <dt>Alat &amp; Kolaborasi</dt>
+        <dd><span class="chip">Git</span><span class="chip">GitHub</span></dd>
+
+        <dt>Bidang Keahlian</dt>
+        <dd><span class="chip">Sistem Informasi Kepegawaian</span><span class="chip">Penilaian Kinerja Pegawai (SKP, IKT)</span><span class="chip">Arsip Dokumen Digital</span></dd>
+      </dl>
+    </section>
+
+    <!-- =========================== PELATIHAN =========================== -->
+    <section class="bagian utuh" aria-labelledby="h-pelatihan">
+      <h2 class="judul" id="h-pelatihan">Pelatihan</h2>
+      <div class="kartu">
+        <h3>Pelatihan Pengelolaan Sumber Daya Manusia di Lingkungan Universitas Negeri Surabaya</h3>
+        <p class="penyelenggara">Subdirektorat Sumber Daya Manusia, Universitas Negeri Surabaya</p>
+        <p class="keterangan">2023, Aston Sidoarjo City Hotel &amp; Conference Center</p>
       </div>
-
-      <!-- ============================ KOLOM SAMPING ============================ -->
-      <aside class="samping">
-
-        <section class="bagian" aria-labelledby="h-keahlian">
-          <h2 class="judul-bagian" id="h-keahlian">Keahlian</h2>
-          <div class="kelompok">
-            <h3>Pengembangan web</h3>
-            <ul class="label">
-              <li>PHP</li><li>CodeIgniter 3</li><li>JavaScript</li><li>jQuery</li>
-              <li>HTML &amp; CSS</li><li>Bootstrap 5</li>
-            </ul>
-          </div>
-          <div class="kelompok">
-            <h3>Basis data</h3>
-            <ul class="label">
-              <li>MySQL</li><li>MariaDB</li><li>Stored procedure</li><li>Perancangan skema</li>
-            </ul>
-          </div>
-          <div class="kelompok">
-            <h3>Integrasi dan alat</h3>
-            <ul class="label">
-              <li>REST API</li><li>Git</li><li>GitHub</li>
-            </ul>
-          </div>
-          <div class="kelompok">
-            <h3>Bidang</h3>
-            <ul class="label">
-              <li>Sistem informasi kepegawaian</li><li>Penilaian kinerja (SKP, IKT)</li><li>Arsip dokumen digital</li>
-            </ul>
-          </div>
-        </section>
-
-        <section class="bagian" aria-labelledby="h-pendidikan">
-          <h2 class="judul-bagian" id="h-pendidikan">Pendidikan</h2>
-          <ul class="riwayat">
-            <li>
-              <h3>Magister Teknik Informatika</h3>
-              <p class="tempat">Institut Teknologi Sepuluh Nopember (ITS), Surabaya</p>
-              <p class="kapan">Lulus Agustus 2025</p>
-            </li>
-            <li>
-              <h3>Sarjana Terapan Teknik Informatika</h3>
-              <p class="tempat">Jurusan Teknologi Informasi, Politeknik Negeri Malang</p>
-              <!-- Tambahkan tahun lulus D4, contoh: <p class="kapan">Lulus 2019</p> -->
-            </li>
-          </ul>
-        </section>
-
-        <section class="bagian" aria-labelledby="h-pelatihan">
-          <h2 class="judul-bagian" id="h-pelatihan">Pelatihan</h2>
-          <ul class="riwayat">
-            <li>
-              <h3>Pengelolaan Sumber Daya Manusia di Lingkungan Universitas Negeri Surabaya</h3>
-              <p class="tempat">Subdirektorat SDM UNESA, Sidoarjo</p>
-              <p class="kapan">2023</p>
-            </li>
-          </ul>
-        </section>
-
-      </aside>
-    </div>
+    </section>
 
     <p class="kaki tanpa-cetak">Diperbarui November 2026</p>
   </main>
