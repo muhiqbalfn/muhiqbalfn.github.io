@@ -4,419 +4,482 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>Muhammad Iqbal Firdaus Nuzula, S.Tr.Kom., M.Kom. | CV</title>
-  <meta name="description" content="Curriculum vitae Muhammad Iqbal Firdaus Nuzula, S.Tr.Kom., M.Kom. Pengembang sistem informasi, Magister Teknik Informatika ITS.">
-  <meta property="og:title" content="Muhammad Iqbal Firdaus Nuzula, S.Tr.Kom., M.Kom.">
-  <meta property="og:description" content="Pengembang Sistem Informasi | Pengolah Data dan Informasi | PHP & MySQL Developer">
-  <meta property="og:type" content="profile">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213D'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23C9A86A' text-anchor='middle'%3EMI%3C/text%3E%3C/svg%3E">
+  <title>Curriculum Vitae</title>
+  <meta name="description" content="Curriculum vitae dan portofolio.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232D3748'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3ECV%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --latar:     #EDF0F4;
-      --lembar:    #FFFFFF;
-      --navy:      #14213D;
-      --tinta:     #1F2937;
-      --redup:     #64748B;
-      --garis:     #E2E6EC;
-      --tipis:     #F6F7F9;
-      --emas:      #B08D57;
-      --emas-teks: #85662F;
-      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-      --sans:  "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+      --gelap:  #1A202C;
+      --tinta:  #2D3748;
+      --isi:    #4A5568;
+      --redup:  #718096;
+      --garis:  #E2E8F0;
+      --kotak:  #F7F8FA;
+      --titik:  #A0AEC0;
+      --huruf: "Noto Sans", "Open Sans", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
     }
-
     * { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
-      background: var(--latar);
-      color: var(--tinta);
-      font-family: var(--sans);
+      background: #FFFFFF;
+      color: var(--isi);
+      font-family: var(--huruf);
       font-size: 15px;
-      line-height: 1.65;
+      line-height: 1.7;
     }
     a { color: inherit; text-decoration: none; }
-    a:hover { color: var(--navy); text-decoration: underline; text-decoration-color: var(--emas); text-underline-offset: 3px; }
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--emas); outline-offset: 3px; border-radius: 3px; }
+    a:hover { color: var(--gelap); text-decoration: underline; text-underline-offset: 2px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--tinta); outline-offset: 3px; border-radius: 3px; }
 
-    /* ======================= BILAH ATAS ======================= */
-    .bilah {
-      max-width: 900px;
-      margin: 28px auto 14px;
-      display: flex;
-      justify-content: flex-end;
-    }
-    .tombol {
-      font: 600 .84rem var(--sans);
-      color: #F3E9D6;
-      background: var(--navy);
-      border: 1px solid var(--navy);
-      border-radius: 6px;
-      padding: 9px 16px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .tombol:hover { background: #1D2F55; }
-    .tombol svg { width: 16px; height: 16px; color: var(--emas); }
+    .halaman { max-width: 860px; margin: 0 auto; padding: 48px 32px 96px; }
 
-    /* ======================= LEMBAR ======================= */
-    .lembar {
-      max-width: 900px;
-      margin: 0 auto 48px;
-      background: var(--lembar);
-      padding: 60px 72px 56px;
-      border-top: 6px solid var(--navy);
-      box-shadow: 0 1px 2px rgba(20, 33, 61, .06), 0 18px 48px rgba(20, 33, 61, .10);
-    }
-
-    /* ======================= KEPALA ======================= */
-    .kepala { padding-bottom: 26px; position: relative; border-bottom: 2px solid var(--navy); }
+    /* ---------------- Kepala (rata tengah) ---------------- */
+    .kepala { text-align: center; margin-bottom: 34px; }
+    .nama { margin: 0; font-size: 2.35rem; font-weight: 700; line-height: 1.2; color: var(--tinta); letter-spacing: -0.01em; }
+    .gelar { margin: 2px 0 0; font-size: 1rem; font-weight: 600; color: var(--redup); }
+    .jabatan { margin: 8px 0 0; font-size: 1.08rem; font-weight: 600; color: var(--redup); }
+    .kontak { margin: 8px 0 0; font-size: .86rem; color: var(--isi); line-height: 1.6; }
+    .kontak .baris + .baris { margin-top: 1px; }
+    .pisah { margin: 0 8px; color: var(--titik); }
     .kepala::after {
       content: "";
-      position: absolute;
-      left: 0; right: 0; bottom: -6px;
-      height: 1px;
-      background: var(--emas);
+      display: block;
+      width: 150px; height: 2px;
+      margin: 16px auto 0;
+      background: var(--garis);
     }
-    .nama {
-      margin: 0;
-      font-family: var(--serif);
-      font-weight: 700;
-      font-size: clamp(2.3rem, 5.4vw, 3.35rem);
-      line-height: 1.04;
-      letter-spacing: .005em;
-      color: var(--navy);
-    }
-    .gelar {
-      margin: 4px 0 0;
-      font-family: var(--serif);
-      font-weight: 600;
-      font-size: 1.3rem;
-      color: var(--emas-teks);
-    }
-    .baris {
-      margin: 12px 0 0;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 4px 0;
-    }
-    .baris > * { display: inline-flex; align-items: center; gap: 7px; }
-    .baris > * + *::before {
-      content: "|";
-      color: var(--emas);
-      margin: 0 12px;
-      font-weight: 400;
-    }
-    .jabatan-utama { font-weight: 600; font-size: 1.02rem; color: var(--tinta); }
-    .kontak { color: var(--redup); font-size: .93rem; margin-top: 8px; }
-    .kontak svg { width: 15px; height: 15px; color: var(--emas); flex: none; }
 
-    /* ======================= BAGIAN ======================= */
-    .bagian { margin-top: 36px; }
+    /* ---------------- Judul bagian ---------------- */
+    .bagian { margin-top: 30px; }
     .judul {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin: 0 0 18px;
-      font-size: .8rem;
-      font-weight: 800;
-      letter-spacing: .16em;
+      margin: 0 0 22px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--tinta);
+      font-size: 1.32rem;
+      font-weight: 700;
+      letter-spacing: .01em;
       text-transform: uppercase;
-      color: var(--navy);
+      color: var(--gelap);
     }
-    .judul::before {
-      content: "";
-      width: 8px; height: 8px;
-      background: var(--emas);
-      transform: rotate(45deg);
-      flex: none;
+    .sub-judul {
+      margin: 0 0 14px;
+      font-size: .95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--tinta);
     }
-    .judul::after { content: ""; flex: 1; height: 1px; background: var(--garis); }
+    .ringkasan { margin: 0; text-align: justify; }
 
-    .ringkasan { margin: 0; color: #334155; text-align: justify; hyphens: auto; }
-
-    /* Entri pengalaman & pendidikan */
-    .entri + .entri { margin-top: 24px; padding-top: 22px; border-top: 1px dashed var(--garis); }
-    .entri h3 { margin: 0; font-size: 1.06rem; font-weight: 700; color: var(--navy); line-height: 1.4; }
-    .organisasi { margin: 2px 0 0; font-weight: 600; font-size: .95rem; color: var(--emas-teks); }
-    .meta {
-      margin-top: 4px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 2px 16px;
-      font-size: .88rem;
+    /* ---------------- Entri bergaris (pengalaman & pendidikan) ---------------- */
+    .entri {
+      position: relative;
+      padding-left: 22px;
+      border-left: 2px solid var(--tinta);
+      margin-left: 6px;
     }
-    .meta .waktu { font-weight: 600; color: var(--tinta); font-variant-numeric: tabular-nums; }
-    .meta .lokasi { color: var(--redup); display: inline-flex; align-items: center; gap: 6px; }
-    .meta svg { width: 13px; height: 13px; color: var(--emas); }
-
-    .poin { list-style: none; margin: 10px 0 0; padding: 0; }
-    .poin li { position: relative; padding-left: 20px; margin-top: 6px; color: #334155; }
-    .poin li::before {
+    .entri + .entri { margin-top: 28px; }
+    .entri::before {
       content: "";
       position: absolute;
-      left: 3px; top: .62em;
-      width: 6px; height: 6px;
-      background: var(--emas);
-      transform: rotate(45deg);
+      left: -9px; top: 3px;
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      background: var(--gelap);
     }
+    .entri h3 { margin: 0; font-size: 1.12rem; font-weight: 700; line-height: 1.4; color: var(--gelap); }
+    .instansi { margin: 2px 0 0; font-size: .98rem; font-weight: 600; color: var(--isi); }
+    .meta { margin-top: 4px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; font-size: .86rem; }
+    .meta .waktu { font-weight: 600; color: var(--isi); }
+    .meta .lokasi { color: var(--redup); }
+    .nilai { margin: 10px 0 0; font-size: .86rem; font-weight: 600; color: var(--isi); }
 
-    /* Keahlian */
-    .keahlian { display: grid; grid-template-columns: 13rem 1fr; gap: 14px 20px; align-items: start; }
-    .keahlian dt {
-      font-size: .74rem;
-      font-weight: 700;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--redup);
-      padding-top: 5px;
+    .poin { list-style: none; margin: 12px 0 0; padding: 0; }
+    .poin li { position: relative; padding-left: 18px; margin-top: 8px; text-align: justify; }
+    .poin li::before { content: "•"; position: absolute; left: 2px; top: 0; color: var(--tinta); }
+    .poin.kecil li { font-size: .86rem; color: var(--isi); margin-top: 6px; line-height: 1.6; }
+    .poin.kecil li::before { color: var(--titik); }
+
+    /* ---------------- Publikasi ---------------- */
+    .profil-pub { margin: 0 0 4px; font-size: .9rem; }
+    .profil-pub a { font-weight: 600; color: var(--tinta); word-break: break-all; }
+    .statistik-pub { margin: 0 0 18px; font-size: .86rem; color: var(--redup); }
+    .pub { padding-left: 14px; border-left: 2px solid var(--garis); }
+    .pub + .pub { margin-top: 20px; }
+    .pub h3 { margin: 0; font-size: .98rem; font-weight: 600; color: var(--gelap); line-height: 1.45; }
+    .pub .penulis { margin: 3px 0 0; font-size: .82rem; color: var(--isi); }
+    .pub .forum { margin: 3px 0 0; font-size: .82rem; color: var(--isi); }
+    .pub .forum strong { font-weight: 600; color: var(--tinta); }
+    .pub .uraian { margin: 3px 0 0; font-size: .82rem; color: var(--redup); }
+    .pub .tautan { display: inline-block; margin-top: 3px; font-size: .82rem; font-weight: 600; color: var(--tinta); }
+
+    /* ---------------- Kotak abu-abu (keahlian, sertifikasi, organisasi) ---------------- */
+    .kotak {
+      background: var(--kotak);
+      border-radius: 6px;
+      padding: 14px 16px 16px;
     }
-    .keahlian dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+    .kotak + .kotak { margin-top: 18px; }
+    .kotak h3 { margin: 0; font-size: .95rem; font-weight: 600; color: var(--gelap); }
+    .kotak .baris-kecil { margin: 3px 0 0; font-size: .82rem; color: var(--isi); }
+    .kotak .baris-sedang { margin: 4px 0 0; font-size: .92rem; color: var(--isi); }
+    .kotak .meta-kotak { margin-top: 8px; display: flex; justify-content: space-between; gap: 12px; font-size: .82rem; color: var(--redup); }
+
+    .kotak.keahlian h3 { text-transform: uppercase; margin-bottom: 12px; font-weight: 600; color: var(--tinta); }
+    .chip-daftar { display: flex; flex-wrap: wrap; gap: 8px; }
     .chip {
-      font-size: .84rem;
-      font-weight: 500;
-      color: var(--navy);
-      background: var(--tipis);
+      font-size: .82rem;
+      color: var(--isi);
+      background: #FFFFFF;
       border: 1px solid var(--garis);
       border-radius: 4px;
       padding: 3px 10px;
-      line-height: 1.4;
+      line-height: 1.5;
     }
 
-    /* Pelatihan */
-    .kartu {
-      background: var(--tipis);
-      border-left: 3px solid var(--emas);
-      padding: 14px 18px;
-      border-radius: 0 6px 6px 0;
+    .pencapaian { margin-top: 26px; }
+    .pencapaian .poin li { font-size: .92rem; }
+    .pencapaian .poin li::before { color: var(--titik); }
+
+    .kaki { margin-top: 40px; text-align: center; font-size: .78rem; color: var(--redup); }
+
+    /* ---------------- Tombol PDF melayang ---------------- */
+    .tombol-pdf {
+      position: fixed;
+      right: 22px; bottom: 22px;
+      display: inline-flex; align-items: center; gap: 8px;
+      font: 600 .85rem var(--huruf);
+      color: #FFFFFF;
+      background: var(--tinta);
+      border: 0;
+      border-radius: 999px;
+      padding: 12px 18px;
+      box-shadow: 0 6px 18px rgba(26, 32, 44, .22);
+      cursor: pointer;
+      z-index: 10;
     }
-    .kartu h3 { margin: 0; font-size: 1rem; font-weight: 700; color: var(--navy); line-height: 1.4; }
-    .kartu .penyelenggara { margin: 3px 0 0; font-weight: 600; font-size: .92rem; color: var(--emas-teks); }
-    .kartu .keterangan { margin: 3px 0 0; font-size: .88rem; color: var(--redup); }
+    .tombol-pdf:hover { background: var(--gelap); }
+    .tombol-pdf svg { width: 17px; height: 17px; }
 
-    .kaki { margin: 40px 0 0; font-size: .78rem; color: var(--redup); text-align: center; }
+    .pita-pratinjau {
+      max-width: 860px; margin: 16px auto 0; padding: 10px 16px;
+      background: #FFF8E6; border: 1px solid #F3DDA8; color: #7B5B12;
+      border-radius: 6px; font-size: .86rem; font-weight: 600; text-align: center;
+    }
+    .pesan { text-align: center; padding: 80px 0; color: var(--redup); }
+    .pesan strong { display: block; margin-bottom: 6px; font-size: 1.05rem; color: var(--tinta); }
 
-    /* ======================= LAYAR KECIL ======================= */
-    @media (max-width: 720px) {
-      .bilah { margin: 0; padding: 12px 16px; }
-      .lembar { margin: 0; padding: 36px 22px 40px; box-shadow: none; }
-      .baris { flex-direction: column; align-items: flex-start; gap: 6px; }
-      .baris > * + *::before { display: none; }
-      .meta { flex-direction: column; }
-      .keahlian { grid-template-columns: 1fr; gap: 6px; }
-      .keahlian dd { margin-bottom: 10px; }
-      .ringkasan { text-align: left; }
+    /* ---------------- Layar kecil ---------------- */
+    @media (max-width: 640px) {
+      .halaman { padding: 32px 20px 96px; }
+      .nama { font-size: 1.85rem; }
+      .kontak .baris { display: flex; flex-direction: column; gap: 2px; }
+      .kontak .pisah { display: none; }
+      .judul { font-size: 1.12rem; }
+      .ringkasan, .poin li { text-align: left; }
+      .tombol-pdf { right: 14px; bottom: 14px; }
+      .pita-pratinjau { margin: 0; border-radius: 0; }
     }
 
-    /* ======================= CETAK / PDF (A4) ======================= */
-    @page { size: A4; margin: 13mm 14mm; }
+    /* ---------------- Cetak / PDF (A4) ---------------- */
+    @page { size: A4; margin: 14mm 15mm; }
     @media print {
-      html { font-size: 9.4pt; }
-      body { font-size: 1rem; line-height: 1.5; background: #FFFFFF; }
+      html { font-size: 9.6pt; }
+      body { font-size: 1rem; line-height: 1.55; }
       .tanpa-cetak { display: none !important; }
-      .lembar { margin: 0; padding: 0; max-width: none; border-top: 0; box-shadow: none; }
-      .nama { font-size: 26pt; }
-      .gelar { font-size: 13pt; }
-      .kepala { padding-bottom: 14px; }
+      .halaman { max-width: none; padding: 0; }
+      .kepala { margin-bottom: 20px; }
       .bagian { margin-top: 20px; }
-      .judul { margin-bottom: 10px; break-after: avoid; }
-      .entri + .entri { margin-top: 12px; padding-top: 10px; }
-      .entri, .kartu, .keahlian dt, .keahlian dd { break-inside: avoid; }
-      .utuh { break-inside: avoid; }
-      .poin li { margin-top: 3px; }
-      .keahlian { gap: 8px 16px; }
-      .chip { padding: 1px 8px; }
+      .judul { margin-bottom: 14px; break-after: avoid; }
+      .sub-judul { break-after: avoid; }
+      .entri + .entri { margin-top: 16px; }
+      .poin li { margin-top: 4px; }
+      .kotak, .pub, .pencapaian li { break-inside: avoid; }
+      .entri h3, .instansi, .meta { break-after: avoid; }
       * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
 </head>
 <body>
 
-  <div class="bilah tanpa-cetak">
-    <button class="tombol" type="button" onclick="window.print()">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
-      Simpan sebagai PDF
-    </button>
+  <div id="pita-pratinjau" class="pita-pratinjau tanpa-cetak" hidden>
+    Mode pratinjau dari halaman admin. Perubahan ini belum tersimpan ke GitHub.
   </div>
 
-  <main class="lembar">
-
-    <!-- =========================== KEPALA =========================== -->
-    <header class="kepala">
-      <h1 class="nama">Muhammad Iqbal Firdaus Nuzula</h1>
-      <p class="gelar">S.Tr.Kom., M.Kom.</p>
-
-      <p class="baris jabatan-utama">
-        <span>Pengembang Sistem Informasi</span>
-        <span>Pengolah Data dan Informasi</span>
-        <span>PHP &amp; MySQL Developer</span>
-      </p>
-
-      <p class="baris kontak">
-        <!-- Nomor ini tampil di internet. Hapus <a> ini jika tidak ingin nomor Anda publik. -->
-        <a href="https://wa.me/6281515734521">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
-          +62 815-1573-4521
-        </a>
-        <!-- Tambahkan email dengan menghapus tanda komentar di bawah ini:
-        <a href="mailto:nama@email.com">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
-          nama@email.com
-        </a>
-        -->
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Jawa Timur, Indonesia
-        </span>
-      </p>
-
-      <p class="baris kontak">
-        <!-- Tambahkan LinkedIn dengan menghapus tanda komentar di bawah ini:
-        <a href="https://linkedin.com/in/username">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9h3zM6.5 7.7a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7S12.5 12.7 12.5 14v5h-3V9h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7z"/></svg>
-          linkedin.com/in/username
-        </a>
-        -->
-        <a href="https://github.com/muhiqbalfn">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 4.3 18.3 4.6 18.3 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
-          github.com/muhiqbalfn
-        </a>
-        <a href="https://muhiqbalfn.github.io">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
-          muhiqbalfn.github.io
-        </a>
-      </p>
-    </header>
-
-    <!-- =========================== RINGKASAN =========================== -->
-    <section class="bagian" aria-labelledby="h-ringkasan">
-      <h2 class="judul" id="h-ringkasan">Ringkasan Profesional</h2>
-      <p class="ringkasan">
-        Pengembang sistem informasi dengan gelar Magister Teknik Informatika dari Institut Teknologi Sepuluh Nopember (ITS)
-        dan pengalaman sejak 2020 di Direktorat Sumber Daya Manusia Universitas Negeri Surabaya. Berpengalaman membangun
-        aplikasi kepegawaian dan penilaian kinerja pegawai berbasis PHP (CodeIgniter) dan MySQL, mulai dari menerjemahkan
-        regulasi menjadi aturan perhitungan, merancang basis data dan stored procedure yang terdokumentasi, hingga menyediakan
-        data yang siap dipakai aplikasi lain. Berorientasi pada sistem yang akurat, terdokumentasi, dan mudah digunakan.
-      </p>
-    </section>
-
-    <!-- =========================== PENGALAMAN =========================== -->
-    <section class="bagian" aria-labelledby="h-pengalaman">
-      <h2 class="judul" id="h-pengalaman">Pengalaman Profesional</h2>
-
-      <article class="entri">
-        <h3>Pengolah Data dan Informasi</h3>
-        <p class="organisasi">Direktorat Sumber Daya Manusia, Universitas Negeri Surabaya</p>
-        <div class="meta">
-          <!-- Sesuaikan bulan dan tahun terakhir bekerja di UNESA -->
-          <span class="waktu">Februari 2025 – 2026</span>
-          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Surabaya, Indonesia</span>
-        </div>
-        <ul class="poin">
-          <li>Membangun modul penilaian Indikator Kinerja Tambahan (IKT) bagi dosen dan tenaga kependidikan, mencakup capaian kinerja berbasis KPI dengan bobot TUSI dan NON TUSI, perilaku kerja, kepatuhan SKP, kepatuhan LHKASN/LHKPN, serta bebas hukuman disiplin.</li>
-          <li>Merancang lima stored procedure MySQL sebagai sumber data IKT bagi aplikasi lain, dengan kontrak kolom terdokumentasi dan halaman pemantauan yang mendeteksi kolom hilang, kolom bergeser, atau prosedur yang gagal dijalankan.</li>
-          <li>Mengembangkan simulasi dan rekap skor IKT seluruh pegawai yang berhak, lengkap dengan rincian dan alasan setiap skor per pegawai.</li>
-          <li>Menghadirkan pengaturan batas tanggal unggah dokumen SKP dan LHKASN/LHKPN yang dapat diubah langsung dari sistem tanpa mengubah kode program.</li>
-          <li>Mengintegrasikan data kepanitiaan dari API e-office, lengkap dengan verifikasi oleh atasan dan konversi otomatis menjadi poin capaian kinerja.</li>
-        </ul>
-      </article>
-
-      <article class="entri">
-        <h3>Pengolah Data dan Informasi (Sistem Informasi)</h3>
-        <p class="organisasi">Direktorat Sumber Daya Manusia, Universitas Negeri Surabaya</p>
-        <div class="meta">
-          <span class="waktu">Mei 2023 – Januari 2025</span>
-          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Surabaya, Indonesia</span>
-        </div>
-        <!-- Tambahkan atau ganti poin sesuai pekerjaan utama pada periode ini -->
-        <ul class="poin">
-          <li>Mengembangkan dan memelihara aplikasi kepegawaian Direktorat SDM berbasis PHP (CodeIgniter 3) dan MySQL.</li>
-          <li>Mengelola dan mengolah data kepegawaian untuk kebutuhan layanan dan pelaporan Direktorat SDM.</li>
-        </ul>
-      </article>
-
-      <article class="entri">
-        <h3>Tenaga IT</h3>
-        <p class="organisasi">Direktorat Sumber Daya Manusia, Universitas Negeri Surabaya</p>
-        <div class="meta">
-          <span class="waktu">November 2020 – April 2023</span>
-          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Surabaya, Indonesia</span>
-        </div>
-        <!-- Tambahkan atau ganti poin sesuai pekerjaan utama pada periode ini -->
-        <ul class="poin">
-          <li>Memberikan dukungan teknologi informasi untuk layanan kepegawaian Direktorat SDM.</li>
-        </ul>
-      </article>
-    </section>
-
-    <!-- =========================== PENDIDIKAN =========================== -->
-    <section class="bagian utuh" aria-labelledby="h-pendidikan">
-      <h2 class="judul" id="h-pendidikan">Pendidikan</h2>
-
-      <article class="entri">
-        <h3>Magister Teknik Informatika (M.Kom.)</h3>
-        <p class="organisasi">Institut Teknologi Sepuluh Nopember (ITS)</p>
-        <div class="meta">
-          <span class="waktu">Lulus Agustus 2025</span>
-          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Surabaya, Indonesia</span>
-        </div>
-        <!-- Tambahkan poin, misalnya judul tesis, IPK, atau publikasi:
-        <ul class="poin"><li>Tesis: ...</li></ul>
-        -->
-      </article>
-
-      <article class="entri">
-        <h3>Sarjana Terapan Teknik Informatika (S.Tr.Kom.)</h3>
-        <p class="organisasi">Politeknik Negeri Malang, Jurusan Teknologi Informasi</p>
-        <div class="meta">
-          <!-- Isi tahun lulus D4, contoh: Lulus 2019 -->
-          <span class="waktu">Program Diploma IV</span>
-          <span class="lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Malang, Indonesia</span>
-        </div>
-      </article>
-    </section>
-
-    <!-- =========================== KEAHLIAN =========================== -->
-    <section class="bagian utuh" aria-labelledby="h-keahlian">
-      <h2 class="judul" id="h-keahlian">Keahlian Teknis</h2>
-      <dl class="keahlian">
-        <dt>Pengembangan Backend</dt>
-        <dd><span class="chip">PHP</span><span class="chip">CodeIgniter 3</span><span class="chip">REST API</span></dd>
-
-        <dt>Pengembangan Frontend</dt>
-        <dd><span class="chip">JavaScript</span><span class="chip">jQuery</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Bootstrap 5</span><span class="chip">DataTables</span></dd>
-
-        <dt>Basis Data</dt>
-        <dd><span class="chip">MySQL</span><span class="chip">MariaDB</span><span class="chip">Stored Procedure</span><span class="chip">Perancangan Skema &amp; Indeks</span></dd>
-
-        <dt>Alat &amp; Kolaborasi</dt>
-        <dd><span class="chip">Git</span><span class="chip">GitHub</span></dd>
-
-        <dt>Bidang Keahlian</dt>
-        <dd><span class="chip">Sistem Informasi Kepegawaian</span><span class="chip">Penilaian Kinerja Pegawai (SKP, IKT)</span><span class="chip">Arsip Dokumen Digital</span></dd>
-      </dl>
-    </section>
-
-    <!-- =========================== PELATIHAN =========================== -->
-    <section class="bagian utuh" aria-labelledby="h-pelatihan">
-      <h2 class="judul" id="h-pelatihan">Pelatihan</h2>
-      <div class="kartu">
-        <h3>Pelatihan Pengelolaan Sumber Daya Manusia di Lingkungan Universitas Negeri Surabaya</h3>
-        <p class="penyelenggara">Subdirektorat Sumber Daya Manusia, Universitas Negeri Surabaya</p>
-        <p class="keterangan">2023, Aston Sidoarjo City Hotel &amp; Conference Center</p>
-      </div>
-    </section>
-
-    <p class="kaki tanpa-cetak">Diperbarui November 2026</p>
+  <main class="halaman" id="cv">
+    <p class="pesan">Memuat CV…</p>
   </main>
+
+  <button class="tombol-pdf tanpa-cetak" type="button" onclick="window.print()" title="Simpan CV sebagai PDF">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+    Simpan PDF
+  </button>
+
+  <!-- Isi CV diambil dari data.json. Ubah isinya lewat admin.html; file ini tidak perlu diedit. -->
+  <script>
+  (function () {
+    'use strict';
+
+    var JUDUL = {
+      id: {
+        ringkasan: 'Ringkasan Profesional', pengalaman: 'Pengalaman Profesional', pendidikan: 'Pendidikan',
+        publikasi: 'Publikasi', keahlian: 'Keahlian Teknis', sertifikasi: 'Sertifikasi & Pencapaian',
+        sertifikasiSub: 'Sertifikasi & Pelatihan', pencapaianSub: 'Pencapaian Utama',
+        organisasi: 'Organisasi Profesional', profilPub: 'Profil penulis', diperbarui: 'Diperbarui',
+        lihat: 'Lihat publikasi', kosongNama: 'Nama belum diisi'
+      },
+      en: {
+        ringkasan: 'Professional Summary', pengalaman: 'Professional Experience', pendidikan: 'Education',
+        publikasi: 'Publications', keahlian: 'Technical Skills', sertifikasi: 'Certifications & Achievements',
+        sertifikasiSub: 'Professional Certifications', pencapaianSub: 'Key Achievements',
+        organisasi: 'Professional Organizations', profilPub: 'Author profile', diperbarui: 'Updated',
+        lihat: 'View publication', kosongNama: 'Name not set'
+      }
+    };
+
+    function teks(v) { return (v === undefined || v === null) ? '' : String(v).trim(); }
+    function daftar(v) { return Array.isArray(v) ? v.map(teks).filter(Boolean) : []; }
+    function el(tag, kelas, isi) {
+      var e = document.createElement(tag);
+      if (kelas) e.className = kelas;
+      if (isi) e.textContent = isi;
+      return e;
+    }
+    function urlAman(u) {
+      u = teks(u);
+      if (!u) return '';
+      if (!/^https?:\/\//i.test(u)) u = 'https://' + u.replace(/^\/+/, '');
+      return /^https?:\/\/[^\s"'<>]+$/i.test(u) ? u : '';
+    }
+    function tanpaProtokol(u) { return u.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, ''); }
+    function tautan(label, href, baru) {
+      var a = el('a', '', label);
+      a.href = href;
+      if (baru) { a.target = '_blank'; a.rel = 'noopener'; }
+      return a;
+    }
+    function barisPisah(item) {
+      var p = el('div', 'baris');
+      item.forEach(function (x, i) {
+        if (i > 0) p.appendChild(el('span', 'pisah', '|'));
+        p.appendChild(x);
+      });
+      return p;
+    }
+    function bagian(judul, isi, cls) {
+      var s = el('section', 'bagian' + (cls ? ' ' + cls : ''));
+      s.appendChild(el('h2', 'judul', judul));
+      isi.forEach(function (x) { if (x) s.appendChild(x); });
+      return s;
+    }
+    function meta(waktu, lokasi) {
+      var m = el('div', 'meta');
+      m.appendChild(el('span', 'waktu', waktu));
+      m.appendChild(el('span', 'lokasi', lokasi));
+      return m;
+    }
+    function poin(arr, kecil) {
+      var ul = el('ul', 'poin' + (kecil ? ' kecil' : ''));
+      arr.forEach(function (x) { ul.appendChild(el('li', '', x)); });
+      return ul;
+    }
+    function rentang(a, b) { return [teks(a), teks(b)].filter(Boolean).join(' - '); }
+
+    function tampilkan(d) {
+      d = d || {};
+      var J = JUDUL[d.bahasa === 'en' ? 'en' : 'id'];
+      document.documentElement.lang = d.bahasa === 'en' ? 'en' : 'id';
+      var cv = document.getElementById('cv');
+      cv.textContent = '';
+      var k = d.kontak || {};
+      var nama = teks(d.nama);
+      var jab = daftar(d.jabatan);
+      document.title = nama ? nama + (jab.length ? ' — ' + jab.slice(0, 2).join(' & ') : '') + ' | CV' : 'Curriculum Vitae';
+
+      // ---------- Kepala ----------
+      var kepala = el('header', 'kepala');
+      kepala.appendChild(el('h1', 'nama', nama || J.kosongNama));
+      if (teks(d.gelar)) kepala.appendChild(el('p', 'gelar', teks(d.gelar)));
+      if (jab.length) kepala.appendChild(el('p', 'jabatan', jab.join(' | ')));
+
+      var kontak = el('div', 'kontak');
+      var b1 = [];
+      var tel = teks(k.telepon);
+      if (tel) {
+        var digit = tel.replace(/\D/g, '').replace(/^0/, '62');
+        b1.push(digit ? tautan(tel, 'https://wa.me/' + digit, true) : el('span', '', tel));
+      }
+      var email = teks(k.email);
+      if (email && /^[^\s@<>"]+@[^\s@<>"]+$/.test(email)) b1.push(tautan(email, 'mailto:' + email));
+      if (teks(k.lokasi)) b1.push(el('span', '', teks(k.lokasi)));
+      if (b1.length) kontak.appendChild(barisPisah(b1));
+
+      var b2 = [];
+      var li = urlAman(k.linkedin);
+      if (li) b2.push(tautan(tanpaProtokol(li), li, true));
+      var gh = teks(k.github).replace(/^https?:\/\/(www\.)?github\.com\//i, '').replace(/\/$/, '');
+      if (gh && /^[A-Za-z0-9-]+$/.test(gh)) b2.push(tautan('github.com/' + gh, 'https://github.com/' + gh, true));
+      var web = urlAman(k.website);
+      if (web) b2.push(tautan(tanpaProtokol(web), web, true));
+      if (b2.length) kontak.appendChild(barisPisah(b2));
+      if (kontak.childNodes.length) kepala.appendChild(kontak);
+      cv.appendChild(kepala);
+
+      // ---------- Ringkasan ----------
+      if (teks(d.ringkasan)) cv.appendChild(bagian(J.ringkasan, [el('p', 'ringkasan', teks(d.ringkasan))]));
+
+      // ---------- Pengalaman ----------
+      var peng = (d.pengalaman || []).filter(function (x) { return teks(x.jabatan) || teks(x.instansi); });
+      if (peng.length) {
+        cv.appendChild(bagian(J.pengalaman, peng.map(function (x) {
+          var a = el('article', 'entri');
+          a.appendChild(el('h3', '', teks(x.jabatan)));
+          if (teks(x.instansi)) a.appendChild(el('p', 'instansi', teks(x.instansi)));
+          a.appendChild(meta(rentang(x.mulai, x.selesai), teks(x.lokasi)));
+          var p = daftar(x.poin);
+          if (p.length) a.appendChild(poin(p, false));
+          return a;
+        })));
+      }
+
+      // ---------- Pendidikan ----------
+      var pend = (d.pendidikan || []).filter(function (x) { return teks(x.gelar) || teks(x.institusi); });
+      if (pend.length) {
+        cv.appendChild(bagian(J.pendidikan, pend.map(function (x) {
+          var a = el('article', 'entri');
+          a.appendChild(el('h3', '', teks(x.gelar)));
+          if (teks(x.institusi)) a.appendChild(el('p', 'instansi', teks(x.institusi)));
+          a.appendChild(meta(teks(x.waktu), teks(x.lokasi)));
+          var p = daftar(x.poin);
+          if (p.length) a.appendChild(poin(p, true));
+          if (teks(x.nilai)) a.appendChild(el('p', 'nilai', teks(x.nilai)));
+          return a;
+        })));
+      }
+
+      // ---------- Publikasi ----------
+      var pub = (d.publikasi || []).filter(function (x) { return teks(x.judul); });
+      if (pub.length) {
+        var isiPub = [];
+        var prof = d.publikasi_profil || {};
+        var profUrl = urlAman(prof.tautan);
+        if (profUrl) {
+          var pp = el('p', 'profil-pub', J.profilPub + ': ');
+          pp.appendChild(tautan(profUrl, profUrl, true));
+          isiPub.push(pp);
+        }
+        if (teks(prof.keterangan)) isiPub.push(el('p', 'statistik-pub', teks(prof.keterangan)));
+        pub.forEach(function (x) {
+          var a = el('article', 'pub');
+          a.appendChild(el('h3', '', teks(x.judul)));
+          if (teks(x.penulis)) a.appendChild(el('p', 'penulis', teks(x.penulis)));
+          if (teks(x.forum) || teks(x.info)) {
+            var f = el('p', 'forum');
+            if (teks(x.forum)) f.appendChild(el('strong', '', teks(x.forum)));
+            if (teks(x.info)) f.appendChild(document.createTextNode((teks(x.forum) ? ' • ' : '') + teks(x.info)));
+            a.appendChild(f);
+          }
+          if (teks(x.ringkasan)) a.appendChild(el('p', 'uraian', teks(x.ringkasan)));
+          var u = urlAman(x.tautan);
+          if (u) a.appendChild(Object.assign(tautan(J.lihat, u, true), { className: 'tautan' }));
+          isiPub.push(a);
+        });
+        cv.appendChild(bagian(J.publikasi, isiPub));
+      }
+
+      // ---------- Keahlian ----------
+      var kh = (d.keahlian || []).filter(function (x) { return teks(x.kategori) && daftar(x.daftar).length; });
+      if (kh.length) {
+        cv.appendChild(bagian(J.keahlian, kh.map(function (x) {
+          var kt = el('div', 'kotak keahlian');
+          kt.appendChild(el('h3', '', teks(x.kategori)));
+          var cd = el('div', 'chip-daftar');
+          daftar(x.daftar).forEach(function (c) { cd.appendChild(el('span', 'chip', c)); });
+          kt.appendChild(cd);
+          return kt;
+        })));
+      }
+
+      // ---------- Sertifikasi & pencapaian ----------
+      var ser = (d.sertifikasi || []).filter(function (x) { return teks(x.nama); });
+      var cap = daftar(d.pencapaian);
+      if (ser.length || cap.length) {
+        var isiSer = [];
+        if (ser.length) {
+          isiSer.push(el('h3', 'sub-judul', J.sertifikasiSub));
+          ser.forEach(function (x) {
+            var kt = el('div', 'kotak');
+            kt.appendChild(el('h3', '', teks(x.nama)));
+            if (teks(x.penerbit)) kt.appendChild(el('p', 'baris-kecil', teks(x.penerbit)));
+            if (teks(x.keterangan)) kt.appendChild(el('p', 'baris-kecil', teks(x.keterangan)));
+            isiSer.push(kt);
+          });
+        }
+        if (cap.length) {
+          var wc = el('div', 'pencapaian');
+          wc.appendChild(el('h3', 'sub-judul', J.pencapaianSub));
+          wc.appendChild(poin(cap, false));
+          isiSer.push(wc);
+        }
+        cv.appendChild(bagian(J.sertifikasi, isiSer));
+      }
+
+      // ---------- Organisasi ----------
+      var org = (d.organisasi || []).filter(function (x) { return teks(x.peran) || teks(x.organisasi); });
+      if (org.length) {
+        cv.appendChild(bagian(J.organisasi, org.map(function (x) {
+          var kt = el('div', 'kotak');
+          kt.appendChild(el('h3', '', teks(x.peran)));
+          if (teks(x.organisasi)) kt.appendChild(el('p', 'baris-sedang', teks(x.organisasi)));
+          var m = el('div', 'meta-kotak');
+          m.appendChild(el('span', '', teks(x.waktu)));
+          m.appendChild(el('span', '', teks(x.lokasi)));
+          kt.appendChild(m);
+          return kt;
+        })));
+      }
+
+      if (teks(d.diperbarui)) cv.appendChild(el('p', 'kaki tanpa-cetak', J.diperbarui + ' ' + teks(d.diperbarui)));
+    }
+
+    function gagal(pesan) {
+      var cv = document.getElementById('cv');
+      cv.textContent = '';
+      var box = el('div', 'pesan');
+      box.appendChild(el('strong', '', 'CV belum bisa ditampilkan'));
+      box.appendChild(el('span', '', pesan));
+      cv.appendChild(box);
+    }
+
+    // Mode pratinjau dari admin.html: ambil draf dari penyimpanan browser
+    if (/[?&]pratinjau=1\b/.test(location.search)) {
+      try {
+        var draf = localStorage.getItem('cv-draf');
+        if (draf) {
+          document.getElementById('pita-pratinjau').hidden = false;
+          tampilkan(JSON.parse(draf));
+          return;
+        }
+      } catch (e) { /* lanjut memuat data.json */ }
+    }
+
+    fetch('data.json?v=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('File data.json tidak ditemukan (kode ' + r.status + '). Unggah data.json ke repository yang sama.');
+        return r.json();
+      })
+      .then(tampilkan)
+      .catch(function (e) {
+        gagal(location.protocol === 'file:'
+          ? 'Halaman ini dibuka langsung dari komputer. Buka lewat alamat GitHub Pages Anda, atau pakai tombol Pratinjau di admin.html.'
+          : (e && e.message) || 'Terjadi kesalahan saat memuat data.json.');
+      });
+  })();
+  </script>
 </body>
 </html>

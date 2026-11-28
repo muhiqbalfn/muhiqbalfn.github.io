@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light">
+  <title>Kelola CV</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232D3748'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3ECV%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gelap: #1A202C; --tinta: #2D3748; --isi: #4A5568; --redup: #718096;
+      --garis: #E2E8F0; --latar: #F4F6F9; --putih: #FFFFFF;
+      --hijau: #2F855A; --hijau-muda: #E6F4EA; --merah: #C53030; --merah-muda: #FDECEC; --kuning-muda: #FFF8E6;
+      --huruf: "Noto Sans", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--latar); color: var(--isi); font: 14px/1.6 var(--huruf); }
+    a { color: var(--tinta); }
+    button, input, textarea, select { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid var(--tinta); outline-offset: 2px; }
+
+    /* ---------------- Bilah atas ---------------- */
+    .atas {
+      position: sticky; top: 0; z-index: 20;
+      background: var(--putih); border-bottom: 1px solid var(--garis);
+      display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+      padding: 12px 24px;
+    }
+    .merek { display: flex; align-items: center; gap: 10px; margin-right: auto; }
+    .merek .logo { width: 34px; height: 34px; border-radius: 8px; background: var(--tinta); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 13px; }
+    .merek h1 { margin: 0; font-size: 1.05rem; color: var(--gelap); line-height: 1.2; }
+    .merek small { display: block; color: var(--redup); font-size: .78rem; }
+    .status { font-size: .8rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--latar); color: var(--redup); border: 1px solid var(--garis); white-space: nowrap; }
+    .status.ok { background: var(--hijau-muda); color: var(--hijau); border-color: #BFE3CB; }
+    .status.ubah { background: var(--kuning-muda); color: #7B5B12; border-color: #F3DDA8; }
+    .aksi-atas { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .tombol {
+      display: inline-flex; align-items: center; gap: 7px;
+      border: 1px solid var(--garis); background: var(--putih); color: var(--tinta);
+      border-radius: 7px; padding: 7px 13px; font-weight: 600; font-size: .85rem; cursor: pointer;
+    }
+    .tombol:hover { border-color: #CBD5E0; background: #FAFBFC; }
+    .tombol.utama { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+    .tombol.utama:hover { background: var(--gelap); }
+    .tombol.bahaya { color: var(--merah); }
+    .tombol.bahaya:hover { background: var(--merah-muda); border-color: #F5C2C2; }
+    .tombol.kecil { padding: 4px 9px; font-size: .78rem; }
+    .tombol:disabled { opacity: .5; cursor: not-allowed; }
+    .tombol svg { width: 15px; height: 15px; }
+
+    /* ---------------- Tata letak ---------------- */
+    .tata { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 28px; padding: 24px; }
+    .navigasi { position: sticky; top: 84px; align-self: start; }
+    .navigasi a {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 7px 12px; border-radius: 7px; text-decoration: none; color: var(--isi); font-weight: 500;
+    }
+    .navigasi a:hover { background: var(--putih); color: var(--gelap); }
+    .navigasi .hitung { font-size: .74rem; font-weight: 600; color: var(--redup); background: var(--putih); border: 1px solid var(--garis); border-radius: 999px; padding: 0 7px; }
+
+    .kartu { background: var(--putih); border: 1px solid var(--garis); border-radius: 10px; padding: 20px 22px; scroll-margin-top: 84px; }
+    .kartu + .kartu { margin-top: 18px; }
+    .kartu > h2 { margin: 0; font-size: 1.02rem; color: var(--gelap); }
+    .kartu > .petunjuk { margin: 2px 0 16px; color: var(--redup); font-size: .84rem; }
+
+    .kisi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .kisi .penuh { grid-column: 1 / -1; }
+    label.isian { display: block; }
+    label.isian span { display: block; font-size: .8rem; font-weight: 600; color: var(--tinta); margin-bottom: 4px; }
+    label.isian span em { font-style: normal; font-weight: 400; color: var(--redup); }
+    input[type=text], input[type=password], input[type=url], input[type=email], textarea, select {
+      width: 100%; background: var(--putih); border: 1px solid #CBD5E0; border-radius: 7px; padding: 8px 10px; font-size: .9rem; color: var(--gelap);
+    }
+    textarea { resize: vertical; min-height: 84px; line-height: 1.55; }
+    input:focus, textarea:focus, select:focus { border-color: var(--tinta); outline: none; box-shadow: 0 0 0 3px rgba(45, 55, 72, .12); }
+
+    /* ---------------- Daftar entri ---------------- */
+    .entri { border: 1px solid var(--garis); border-radius: 9px; background: #FCFCFD; }
+    .entri + .entri { margin-top: 12px; }
+    .entri-kepala { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--garis); }
+    .entri-kepala .nomor { width: 24px; height: 24px; border-radius: 50%; background: var(--tinta); color: #fff; display: grid; place-items: center; font-size: .75rem; font-weight: 700; flex: none; }
+    .entri-kepala .judul-entri { font-weight: 600; color: var(--gelap); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .entri-kepala .judul-entri.kosong { color: var(--redup); font-weight: 500; font-style: italic; }
+    .entri-badan { padding: 14px 12px; }
+    .tambah { margin-top: 12px; width: 100%; justify-content: center; border-style: dashed; color: var(--isi); }
+    .kosong-info { padding: 14px; text-align: center; color: var(--redup); border: 1px dashed var(--garis); border-radius: 9px; }
+
+    /* ---------------- Koneksi ---------------- */
+    .koneksi details { margin-top: 12px; background: var(--latar); border-radius: 8px; padding: 10px 14px; }
+    .koneksi summary { cursor: pointer; font-weight: 600; color: var(--tinta); }
+    .koneksi ol { margin: 8px 0 0; padding-left: 20px; }
+    .koneksi ol li { margin-top: 4px; }
+    .baris-aksi { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 14px; }
+    .centang { display: inline-flex; align-items: center; gap: 6px; font-size: .84rem; color: var(--isi); margin-right: auto; }
+
+    /* ---------------- Notifikasi ---------------- */
+    .notif { position: fixed; right: 20px; bottom: 20px; display: flex; flex-direction: column; gap: 8px; z-index: 50; max-width: min(420px, calc(100vw - 40px)); }
+    .notif div { background: var(--gelap); color: #fff; padding: 11px 15px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); font-size: .86rem; }
+    .notif div.ok { background: var(--hijau); }
+    .notif div.galat { background: var(--merah); }
+
+    @media (max-width: 900px) {
+      .tata { grid-template-columns: 1fr; padding: 16px; }
+      .navigasi { position: static; display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+      .navigasi a { white-space: nowrap; background: var(--putih); border: 1px solid var(--garis); gap: 8px; }
+      .kisi { grid-template-columns: 1fr; }
+      .atas { padding: 10px 16px; }
+    }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  </style>
+</head>
+<body>
+
+  <header class="atas">
+    <div class="merek">
+      <div class="logo">CV</div>
+      <div><h1>Kelola CV</h1><small>Ubah isi CV tanpa mengedit kode</small></div>
+    </div>
+    <span class="status" id="status">Belum terhubung ke GitHub</span>
+    <div class="aksi-atas">
+      <button class="tombol" type="button" id="btn-pratinjau">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+        Pratinjau
+      </button>
+      <button class="tombol" type="button" id="btn-unduh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+        Unduh data.json
+      </button>
+      <button class="tombol utama" type="button" id="btn-simpan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>
+        Simpan ke GitHub
+      </button>
+    </div>
+  </header>
+
+  <div class="tata">
+    <nav class="navigasi" id="navigasi" aria-label="Bagian CV"></nav>
+    <main id="formulir"></main>
+  </div>
+
+  <div class="notif" id="notif" aria-live="polite"></div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    // =====================================================================
+    // Struktur formulir. Tipe isian:
+    //   teks    = satu baris          panjang = paragraf
+    //   baris   = daftar, satu per baris (disimpan sebagai array)
+    //   koma    = daftar, dipisah koma  (disimpan sebagai array)
+    // =====================================================================
+    var BAGIAN = [
+      { id: 'identitas', judul: 'Identitas', petunjuk: 'Nama, gelar, dan jabatan yang tampil paling atas.', isian: [
+        { k: 'nama', label: 'Nama lengkap', wajib: true },
+        { k: 'gelar', label: 'Gelar', ph: 'S.Tr.Kom., M.Kom.' },
+        { k: 'jabatan', label: 'Jabatan atau keahlian utama', tipe: 'baris', bantu: 'satu per baris, tampil dipisah garis tegak', penuh: true },
+        { k: 'bahasa', label: 'Bahasa judul bagian', tipe: 'pilih', opsi: [['id', 'Indonesia'], ['en', 'English']] },
+        { k: 'diperbarui', label: 'Teks "Diperbarui"', ph: 'November 2026' }
+      ]},
+      { id: 'kontak', judul: 'Kontak', petunjuk: 'Kosongkan isian yang tidak ingin ditampilkan.', objek: 'kontak', isian: [
+        { k: 'telepon', label: 'Telepon / WhatsApp', ph: '+62 815-0000-0000' },
+        { k: 'email', label: 'Email', ph: 'nama@email.com' },
+        { k: 'lokasi', label: 'Lokasi', ph: 'Surabaya, Indonesia' },
+        { k: 'linkedin', label: 'LinkedIn', ph: 'linkedin.com/in/username' },
+        { k: 'github', label: 'Username GitHub', ph: 'muhiqbalfn' },
+        { k: 'website', label: 'Website', ph: 'muhiqbalfn.github.io' }
+      ]},
+      { id: 'ringkasan', judul: 'Ringkasan profesional', petunjuk: 'Paragraf singkat tentang diri Anda.', isian: [
+        { k: 'ringkasan', label: 'Ringkasan', tipe: 'panjang', penuh: true, baris: 6 }
+      ]},
+      { id: 'pengalaman', judul: 'Pengalaman profesional', petunjuk: 'Urutkan dari yang terbaru.', daftar: 'pengalaman', nama: 'pengalaman',
+        ringkas: function (x) { return [x.jabatan, x.instansi].filter(Boolean).join(', '); },
+        isian: [
+          { k: 'jabatan', label: 'Jabatan', wajib: true },
+          { k: 'instansi', label: 'Instansi / perusahaan' },
+          { k: 'mulai', label: 'Mulai', ph: 'Februari 2025' },
+          { k: 'selesai', label: 'Selesai', ph: 'Sekarang' },
+          { k: 'lokasi', label: 'Lokasi', ph: 'Surabaya, Indonesia', penuh: true },
+          { k: 'poin', label: 'Uraian pekerjaan', tipe: 'baris', bantu: 'satu poin per baris', penuh: true, baris: 5 }
+        ]},
+      { id: 'pendidikan', judul: 'Pendidikan', petunjuk: 'Urutkan dari jenjang tertinggi.', daftar: 'pendidikan', nama: 'pendidikan',
+        ringkas: function (x) { return [x.gelar, x.institusi].filter(Boolean).join(', '); },
+        isian: [
+          { k: 'gelar', label: 'Gelar / program studi', wajib: true },
+          { k: 'institusi', label: 'Institusi' },
+          { k: 'waktu', label: 'Periode', ph: 'September 2023 - Agustus 2025' },
+          { k: 'lokasi', label: 'Lokasi', ph: 'Surabaya, Indonesia' },
+          { k: 'nilai', label: 'Nilai', ph: 'IPK: 3.75', penuh: true },
+          { k: 'poin', label: 'Keterangan', tipe: 'baris', bantu: 'satu poin per baris, misalnya judul tesis', penuh: true }
+        ]},
+      { id: 'publikasi', judul: 'Publikasi', petunjuk: 'Profil penulis bersifat opsional.', daftar: 'publikasi', nama: 'publikasi',
+        objekTambahan: { k: 'publikasi_profil', isian: [
+          { k: 'tautan', label: 'Tautan profil penulis', ph: 'https://ieeexplore.ieee.org/author/...' },
+          { k: 'keterangan', label: 'Keterangan profil', ph: 'Publikasi: 5   Sitasi: 2' }
+        ]},
+        ringkas: function (x) { return x.judul; },
+        isian: [
+          { k: 'judul', label: 'Judul', wajib: true, penuh: true },
+          { k: 'penulis', label: 'Penulis', penuh: true },
+          { k: 'forum', label: 'Konferensi / jurnal' },
+          { k: 'info', label: 'Info tambahan', ph: '2024 • IEEE • Cited by: 1' },
+          { k: 'ringkasan', label: 'Ringkasan singkat', tipe: 'panjang', penuh: true, baris: 3 },
+          { k: 'tautan', label: 'Tautan publikasi', penuh: true }
+        ]},
+      { id: 'keahlian', judul: 'Keahlian teknis', petunjuk: 'Setiap kategori tampil sebagai kotak berisi label.', daftar: 'keahlian', nama: 'kategori',
+        ringkas: function (x) { return x.kategori; },
+        isian: [
+          { k: 'kategori', label: 'Kategori', wajib: true, ph: 'Pengembangan Backend' },
+          { k: 'daftar', label: 'Keahlian', tipe: 'koma', bantu: 'pisahkan dengan koma', ph: 'PHP, CodeIgniter 3, REST API' }
+        ]},
+      { id: 'sertifikasi', judul: 'Sertifikasi & pelatihan', petunjuk: 'Sertifikat, pelatihan, atau kursus.', daftar: 'sertifikasi', nama: 'sertifikasi',
+        ringkas: function (x) { return x.nama; },
+        isian: [
+          { k: 'nama', label: 'Nama sertifikasi / pelatihan', wajib: true, penuh: true },
+          { k: 'penerbit', label: 'Penerbit / penyelenggara' },
+          { k: 'keterangan', label: 'Keterangan', ph: '2023, Surabaya' }
+        ]},
+      { id: 'pencapaian', judul: 'Pencapaian utama', petunjuk: 'Penghargaan atau pencapaian penting.', isian: [
+        { k: 'pencapaian', label: 'Pencapaian', tipe: 'baris', bantu: 'satu per baris', penuh: true, baris: 4 }
+      ]},
+      { id: 'organisasi', judul: 'Organisasi profesional', petunjuk: 'Keanggotaan organisasi atau komunitas.', daftar: 'organisasi', nama: 'organisasi',
+        ringkas: function (x) { return [x.peran, x.organisasi].filter(Boolean).join(', '); },
+        isian: [
+          { k: 'peran', label: 'Peran', wajib: true, ph: 'Anggota' },
+          { k: 'organisasi', label: 'Organisasi' },
+          { k: 'waktu', label: 'Periode', ph: '2024 - Sekarang' },
+          { k: 'lokasi', label: 'Lokasi', ph: 'Surabaya' }
+        ]}
+    ];
+
+    var KOSONG = {
+      nama: '', gelar: '', jabatan: [], bahasa: 'id', diperbarui: '',
+      kontak: { telepon: '', email: '', lokasi: '', linkedin: '', github: '', website: '' },
+      ringkasan: '', pengalaman: [], pendidikan: [],
+      publikasi_profil: { tautan: '', keterangan: '' }, publikasi: [],
+      keahlian: [], sertifikasi: [], pencapaian: [], organisasi: []
+    };
+
+    var data = salin(KOSONG);
+    var sha = null;
+    var berubah = false;
+    var gh = { owner: '', repo: '', branch: 'main', token: '' };
+    var KUNCI = 'cv-admin-koneksi';
+
+    // ---------------- pembantu ----------------
+    function salin(o) { return JSON.parse(JSON.stringify(o)); }
+    function gabung(dasar, isi) {
+      var h = salin(dasar);
+      Object.keys(isi || {}).forEach(function (k) {
+        if (h[k] && typeof h[k] === 'object' && !Array.isArray(h[k]) && isi[k] && typeof isi[k] === 'object' && !Array.isArray(isi[k])) {
+          h[k] = Object.assign(h[k], isi[k]);
+        } else { h[k] = isi[k]; }
+      });
+      return h;
+    }
+    function el(tag, attr, anak) {
+      var e = document.createElement(tag);
+      Object.keys(attr || {}).forEach(function (k) {
+        if (k === 'teks') e.textContent = attr[k];
+        else if (k === 'kelas') e.className = attr[k];
+        else e.setAttribute(k, attr[k]);
+      });
+      (anak || []).forEach(function (a) { if (a) e.appendChild(a); });
+      return e;
+    }
+    function notif(pesan, jenis) {
+      var n = el('div', { kelas: jenis || '', teks: pesan });
+      document.getElementById('notif').appendChild(n);
+      setTimeout(function () { n.remove(); }, jenis === 'galat' ? 9000 : 5000);
+    }
+    function tandaiBerubah() {
+      berubah = true;
+      setStatus();
+      perbaruiNavigasi();
+    }
+    function setStatus() {
+      var s = document.getElementById('status');
+      if (berubah) { s.className = 'status ubah'; s.textContent = 'Ada perubahan belum disimpan'; }
+      else if (gh.token) { s.className = 'status ok'; s.textContent = 'Terhubung: ' + gh.owner + '/' + gh.repo; }
+      else { s.className = 'status'; s.textContent = 'Belum terhubung ke GitHub'; }
+    }
+    function nilaiKe(tipe, v) {
+      if (tipe === 'baris') return v.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+      if (tipe === 'koma') return v.split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+      return v;
+    }
+    function nilaiDari(tipe, v) {
+      if (tipe === 'baris') return Array.isArray(v) ? v.join('\n') : (v || '');
+      if (tipe === 'koma') return Array.isArray(v) ? v.join(', ') : (v || '');
+      return v === undefined || v === null ? '' : String(v);
+    }
+
+    // Membuat satu isian yang langsung terhubung ke objek data
+    function buatIsian(def, wadahObj, saatUbah) {
+      var tipe = def.tipe || 'teks';
+      var input;
+      if (tipe === 'panjang' || tipe === 'baris') {
+        input = el('textarea', { rows: String(def.baris || 3) });
+      } else if (tipe === 'pilih') {
+        input = el('select');
+        def.opsi.forEach(function (o) { input.appendChild(el('option', { value: o[0], teks: o[1] })); });
+      } else {
+        input = el('input', { type: 'text' });
+      }
+      if (def.ph) input.placeholder = def.ph;
+      input.value = nilaiDari(tipe, wadahObj[def.k]);
+      if (tipe === 'pilih' && !input.value) input.value = def.opsi[0][0];
+      input.addEventListener('input', function () {
+        wadahObj[def.k] = nilaiKe(tipe, input.value);
+        tandaiBerubah();
+        if (saatUbah) saatUbah();
+      });
+      var label = el('label', { kelas: 'isian' + (def.penuh ? ' penuh' : '') }, [
+        el('span', {}, [document.createTextNode(def.label + (def.wajib ? ' *' : '')), def.bantu ? el('em', { teks: ' (' + def.bantu + ')' }) : null]),
+        input
+      ]);
+      return label;
+    }
+
+    // ---------------- formulir ----------------
+    function render() {
+      var f = document.getElementById('formulir');
+      f.textContent = '';
+      f.appendChild(kartuKoneksi());
+      BAGIAN.forEach(function (b) { f.appendChild(kartuBagian(b)); });
+      perbaruiNavigasi();
+    }
+
+    function kartuBagian(b) {
+      var kartu = el('section', { kelas: 'kartu', id: 'b-' + b.id }, [
+        el('h2', { teks: b.judul }),
+        el('p', { kelas: 'petunjuk', teks: b.petunjuk })
+      ]);
+
+      if (!b.daftar) {
+        var obj = b.objek ? (data[b.objek] = data[b.objek] || {}) : data;
+        var kisi = el('div', { kelas: 'kisi' });
+        b.isian.forEach(function (def) { kisi.appendChild(buatIsian(def, obj)); });
+        kartu.appendChild(kisi);
+        return kartu;
+      }
+
+      if (b.objekTambahan) {
+        var ot = data[b.objekTambahan.k] = data[b.objekTambahan.k] || {};
+        var kisiT = el('div', { kelas: 'kisi' });
+        b.objekTambahan.isian.forEach(function (def) { kisiT.appendChild(buatIsian(def, ot)); });
+        kisiT.style.marginBottom = '16px';
+        kartu.appendChild(kisiT);
+      }
+
+      var arr = data[b.daftar] = Array.isArray(data[b.daftar]) ? data[b.daftar] : [];
+      var wadah = el('div');
+      if (!arr.length) wadah.appendChild(el('div', { kelas: 'kosong-info', teks: 'Belum ada ' + b.nama + '. Klik tombol di bawah untuk menambah.' }));
+
+      arr.forEach(function (item, i) {
+        var judulEntri = el('span', { kelas: 'judul-entri' });
+        function segarkanJudul() {
+          var t = b.ringkas(item);
+          judulEntri.textContent = t || 'Entri baru (belum diisi)';
+          judulEntri.classList.toggle('kosong', !t);
+        }
+        segarkanJudul();
+
+        var naik = el('button', { kelas: 'tombol kecil', type: 'button', title: 'Pindah ke atas', teks: '↑' });
+        var turun = el('button', { kelas: 'tombol kecil', type: 'button', title: 'Pindah ke bawah', teks: '↓' });
+        var hapus = el('button', { kelas: 'tombol kecil bahaya', type: 'button', teks: 'Hapus' });
+        naik.disabled = i === 0;
+        turun.disabled = i === arr.length - 1;
+        naik.addEventListener('click', function () { pindah(arr, i, i - 1, b.id); });
+        turun.addEventListener('click', function () { pindah(arr, i, i + 1, b.id); });
+        hapus.addEventListener('click', function () {
+          var t = b.ringkas(item) || 'entri ini';
+          if (!confirm('Hapus "' + t + '"?')) return;
+          arr.splice(i, 1);
+          tandaiBerubah();
+          gantiKartu(b);
+        });
+
+        var badan = el('div', { kelas: 'entri-badan' });
+        var kisiE = el('div', { kelas: 'kisi' });
+        b.isian.forEach(function (def) { kisiE.appendChild(buatIsian(def, item, segarkanJudul)); });
+        badan.appendChild(kisiE);
+
+        wadah.appendChild(el('div', { kelas: 'entri' }, [
+          el('div', { kelas: 'entri-kepala' }, [el('span', { kelas: 'nomor', teks: String(i + 1) }), judulEntri, naik, turun, hapus]),
+          badan
+        ]));
+      });
+      kartu.appendChild(wadah);
+
+      var tambah = el('button', { kelas: 'tombol tambah', type: 'button', teks: '+ Tambah ' + b.nama });
+      tambah.addEventListener('click', function () {
+        var baru = {};
+        b.isian.forEach(function (def) { baru[def.k] = (def.tipe === 'baris' || def.tipe === 'koma') ? [] : ''; });
+        arr.push(baru);
+        tandaiBerubah();
+        var k = gantiKartu(b);
+        var semua = k.querySelectorAll('.entri');
+        var akhir = semua[semua.length - 1];
+        if (akhir) { akhir.scrollIntoView({ block: 'center' }); var i1 = akhir.querySelector('input, textarea'); if (i1) i1.focus(); }
+      });
+      kartu.appendChild(tambah);
+      return kartu;
+    }
+
+    function gantiKartu(b) {
+      var lama = document.getElementById('b-' + b.id);
+      var baru = kartuBagian(b);
+      lama.replaceWith(baru);
+      return baru;
+    }
+    function pindah(arr, dari, ke, id) {
+      if (ke < 0 || ke >= arr.length) return;
+      var x = arr.splice(dari, 1)[0];
+      arr.splice(ke, 0, x);
+      tandaiBerubah();
+      gantiKartu(BAGIAN.filter(function (b) { return b.id === id; })[0]);
+    }
+
+    function perbaruiNavigasi() {
+      var nav = document.getElementById('navigasi');
+      nav.textContent = '';
+      nav.appendChild(el('a', { href: '#b-koneksi' }, [el('span', { teks: 'Koneksi GitHub' })]));
+      BAGIAN.forEach(function (b) {
+        var hitung = b.daftar ? (data[b.daftar] || []).length : (b.id === 'pencapaian' ? (data.pencapaian || []).length : null);
+        nav.appendChild(el('a', { href: '#b-' + b.id }, [
+          el('span', { teks: b.judul }),
+          hitung === null ? null : el('span', { kelas: 'hitung', teks: String(hitung) })
+        ]));
+      });
+    }
+
+    // ---------------- koneksi GitHub ----------------
+    function kartuKoneksi() {
+      var owner = el('input', { type: 'text', placeholder: 'muhiqbalfn' });
+      var repo = el('input', { type: 'text', placeholder: 'muhiqbalfn.github.io' });
+      var branch = el('input', { type: 'text', placeholder: 'main' });
+      var token = el('input', { type: 'password', placeholder: 'github_pat_...', autocomplete: 'off' });
+      owner.value = gh.owner; repo.value = gh.repo; branch.value = gh.branch || 'main'; token.value = gh.token;
+
+      var ingat = el('input', { type: 'checkbox' });
+      ingat.checked = !!localStorage.getItem(KUNCI);
+
+      var hubung = el('button', { kelas: 'tombol utama', type: 'button', teks: gh.token ? 'Muat ulang dari GitHub' : 'Hubungkan' });
+      var putus = el('button', { kelas: 'tombol', type: 'button', teks: 'Putuskan' });
+      putus.hidden = !gh.token;
+
+      hubung.addEventListener('click', function () {
+        gh.owner = owner.value.trim(); gh.repo = repo.value.trim(); gh.branch = branch.value.trim() || 'main'; gh.token = token.value.trim();
+        if (!gh.owner || !gh.repo || !gh.token) { notif('Isi username, nama repository, dan token terlebih dahulu.', 'galat'); return; }
+        if (berubah && !confirm('Perubahan yang belum disimpan akan diganti dengan data dari GitHub. Lanjutkan?')) return;
+        if (ingat.checked) localStorage.setItem(KUNCI, JSON.stringify(gh)); else localStorage.removeItem(KUNCI);
+        muatDariGitHub();
+      });
+      putus.addEventListener('click', function () {
+        gh.token = ''; sha = null; localStorage.removeItem(KUNCI);
+        setStatus(); render();
+        notif('Koneksi diputus. Token dihapus dari browser ini.');
+      });
+
+      var bantuan = el('details', {}, [
+        el('summary', { teks: 'Cara membuat token GitHub (sekali saja)' }),
+        el('ol', {}, [
+          el('li', { teks: 'Buka github.com, klik foto profil, lalu Settings > Developer settings > Personal access tokens > Fine-grained tokens.' }),
+          el('li', { teks: 'Klik Generate new token. Isi nama, misalnya "Admin CV", dan pilih masa berlaku.' }),
+          el('li', { teks: 'Pada Repository access pilih Only select repositories, lalu pilih repository CV Anda saja.' }),
+          el('li', { teks: 'Pada Permissions > Repository permissions, ubah Contents menjadi Read and write.' }),
+          el('li', { teks: 'Klik Generate token, salin token-nya, lalu tempel di kolom Token di atas.' })
+        ]),
+        el('p', { teks: 'Token hanya tersimpan di browser ini jika Anda mencentang "Ingat di perangkat ini". Jangan centang di komputer umum.', style: 'margin:8px 0 0;color:var(--redup)' })
+      ]);
+
+      return el('section', { kelas: 'kartu koneksi', id: 'b-koneksi' }, [
+        el('h2', { teks: 'Koneksi GitHub' }),
+        el('p', { kelas: 'petunjuk', teks: 'Diperlukan untuk menyimpan perubahan langsung ke repository. Tanpa koneksi, Anda tetap bisa mengubah data lalu mengunduh data.json.' }),
+        el('div', { kelas: 'kisi' }, [
+          el('label', { kelas: 'isian' }, [el('span', { teks: 'Username GitHub' }), owner]),
+          el('label', { kelas: 'isian' }, [el('span', { teks: 'Nama repository' }), repo]),
+          el('label', { kelas: 'isian' }, [el('span', { teks: 'Branch' }), branch]),
+          el('label', { kelas: 'isian' }, [el('span', { teks: 'Token' }), token])
+        ]),
+        el('div', { kelas: 'baris-aksi' }, [
+          el('label', { kelas: 'centang' }, [ingat, document.createTextNode('Ingat di perangkat ini')]),
+          putus, hubung
+        ]),
+        bantuan
+      ]);
+    }
+
+    function apiUrl() {
+      return 'https://api.github.com/repos/' + encodeURIComponent(gh.owner) + '/' + encodeURIComponent(gh.repo) + '/contents/data.json';
+    }
+    function headerApi() {
+      return { 'Authorization': 'Bearer ' + gh.token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
+    }
+    function keBase64(str) {
+      var b = new TextEncoder().encode(str), s = '';
+      for (var i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000));
+      return btoa(s);
+    }
+    function dariBase64(b64) {
+      var bin = atob(b64.replace(/\s/g, '')), b = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) b[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(b);
+    }
+    function pesanGalat(status, aksi) {
+      if (status === 401) return 'Token tidak valid atau sudah kedaluwarsa. Buat token baru lalu hubungkan lagi.';
+      if (status === 403) return 'Token tidak punya izin ' + aksi + '. Pastikan izin Contents diatur Read and write untuk repository ini.';
+      if (status === 404) return 'Repository atau branch tidak ditemukan. Periksa username, nama repository, dan branch.';
+      if (status === 409) return 'data.json di GitHub berubah sejak dimuat. Klik "Muat ulang dari GitHub", lalu ulangi perubahan Anda.';
+      if (status === 422) return 'GitHub menolak permintaan (kode 422). Muat ulang dari GitHub lalu coba simpan lagi.';
+      return 'Gagal ' + aksi + ' (kode ' + status + ').';
+    }
+
+    function muatDariGitHub() {
+      fetch(apiUrl() + '?ref=' + encodeURIComponent(gh.branch) + '&t=' + Date.now(), { headers: headerApi(), cache: 'no-store' })
+        .then(function (r) {
+          if (r.status === 404) {
+            return fetch('https://api.github.com/repos/' + encodeURIComponent(gh.owner) + '/' + encodeURIComponent(gh.repo), { headers: headerApi() })
+              .then(function (r2) {
+                if (!r2.ok) throw new Error(pesanGalat(r2.status, 'membaca repository'));
+                sha = null; berubah = true; setStatus(); render();
+                notif('Terhubung. data.json belum ada di repository dan akan dibuat saat Anda menyimpan.', 'ok');
+                return null;
+              });
+          }
+          if (!r.ok) throw new Error(pesanGalat(r.status, 'membaca data'));
+          return r.json().then(function (j) {
+            data = gabung(KOSONG, JSON.parse(dariBase64(j.content)));
+            sha = j.sha; berubah = false; setStatus(); render();
+            notif('Terhubung dan data terbaru dimuat dari GitHub.', 'ok');
+          });
+        })
+        .catch(function (e) { notif(e.message || 'Gagal terhubung ke GitHub.', 'galat'); setStatus(); });
+    }
+
+    function simpan() {
+      if (!gh.token) {
+        document.getElementById('b-koneksi').scrollIntoView();
+        notif('Hubungkan ke GitHub dulu, atau pakai "Unduh data.json" lalu unggah manual.', 'galat');
+        return;
+      }
+      if (!String(data.nama || '').trim()) { notif('Nama lengkap wajib diisi.', 'galat'); return; }
+      var tombol = document.getElementById('btn-simpan');
+      tombol.disabled = true;
+      var badan = { message: 'Perbarui isi CV lewat halaman admin', content: keBase64(JSON.stringify(data, null, 2) + '\n'), branch: gh.branch };
+      if (sha) badan.sha = sha;
+      fetch(apiUrl(), { method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, headerApi()), body: JSON.stringify(badan) })
+        .then(function (r) {
+          if (!r.ok) throw new Error(pesanGalat(r.status, 'menyimpan'));
+          return r.json();
+        })
+        .then(function (j) {
+          sha = j.content && j.content.sha; berubah = false; setStatus();
+          notif('Tersimpan ke GitHub. CV di situs akan berubah dalam 1 sampai 2 menit.', 'ok');
+        })
+        .catch(function (e) { notif(e.message || 'Gagal menyimpan.', 'galat'); })
+        .then(function () { tombol.disabled = false; });
+    }
+
+    // ---------------- tombol atas ----------------
+    document.getElementById('btn-simpan').addEventListener('click', simpan);
+    document.getElementById('btn-pratinjau').addEventListener('click', function () {
+      try { localStorage.setItem('cv-draf', JSON.stringify(data)); }
+      catch (e) { notif('Browser menolak menyimpan draf pratinjau.', 'galat'); return; }
+      window.open('index.html?pratinjau=1', '_blank');
+    });
+    document.getElementById('btn-unduh').addEventListener('click', function () {
+      var blob = new Blob([JSON.stringify(data, null, 2) + '\n'], { type: 'application/json' });
+      var a = el('a', { href: URL.createObjectURL(blob), download: 'data.json' });
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+      notif('data.json diunduh. Unggah file ini ke repository untuk memperbarui CV.');
+    });
+    window.addEventListener('beforeunload', function (e) { if (berubah) { e.preventDefault(); e.returnValue = ''; } });
+
+    // ---------------- mulai ----------------
+    try {
+      var tersimpan = JSON.parse(localStorage.getItem(KUNCI) || 'null');
+      if (tersimpan && tersimpan.token) gh = Object.assign(gh, tersimpan);
+    } catch (e) { /* abaikan */ }
+
+    // Tebak username dan repository dari alamat GitHub Pages
+    if (!gh.owner && /\.github\.io$/i.test(location.hostname)) {
+      gh.owner = location.hostname.split('.')[0];
+      var seg = location.pathname.split('/').filter(Boolean);
+      gh.repo = (seg.length > 1) ? seg[0] : location.hostname;
+    }
+
+    if (gh.token) {
+      render(); setStatus();
+      muatDariGitHub();
+    } else {
+      fetch('data.json?v=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { if (j) data = gabung(KOSONG, j); })
+        .catch(function () {})
+        .then(function () { render(); setStatus(); });
+    }
+  })();
+  </script>
+</body>
+</html>

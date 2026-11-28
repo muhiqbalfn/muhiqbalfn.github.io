@@ -1,0 +1,134 @@
+{
+  "nama": "Muhammad Iqbal Firdaus Nuzula",
+  "gelar": "S.Tr.Kom., M.Kom.",
+  "jabatan": [
+    "Pengembang Sistem Informasi",
+    "Pengolah Data dan Informasi",
+    "PHP & MySQL Developer"
+  ],
+  "bahasa": "id",
+  "diperbarui": "November 2026",
+  "kontak": {
+    "telepon": "+62 815-1573-4521",
+    "email": "",
+    "lokasi": "Jawa Timur, Indonesia",
+    "linkedin": "",
+    "github": "muhiqbalfn",
+    "website": "muhiqbalfn.github.io"
+  },
+  "ringkasan": "Pengembang sistem informasi dengan gelar Magister Teknik Informatika dari Institut Teknologi Sepuluh Nopember (ITS) dan pengalaman sejak 2020 di Direktorat Sumber Daya Manusia Universitas Negeri Surabaya. Berpengalaman membangun aplikasi kepegawaian dan penilaian kinerja pegawai berbasis PHP (CodeIgniter) dan MySQL, mulai dari menerjemahkan regulasi menjadi aturan perhitungan, merancang basis data dan stored procedure yang terdokumentasi, hingga menyediakan data yang siap dipakai aplikasi lain. Berorientasi pada sistem yang akurat, terdokumentasi, dan mudah digunakan.",
+  "pengalaman": [
+    {
+      "jabatan": "Pengolah Data dan Informasi",
+      "instansi": "Direktorat Sumber Daya Manusia, Universitas Negeri Surabaya",
+      "mulai": "Februari 2025",
+      "selesai": "2026",
+      "lokasi": "Surabaya, Indonesia",
+      "poin": [
+        "Membangun modul penilaian Indikator Kinerja Tambahan (IKT) bagi dosen dan tenaga kependidikan, mencakup capaian kinerja berbasis KPI dengan bobot TUSI dan NON TUSI, perilaku kerja, kepatuhan SKP, kepatuhan LHKASN/LHKPN, serta bebas hukuman disiplin.",
+        "Merancang lima stored procedure MySQL sebagai sumber data IKT bagi aplikasi lain, dengan kontrak kolom terdokumentasi dan halaman pemantauan yang mendeteksi kolom hilang, kolom bergeser, atau prosedur yang gagal dijalankan.",
+        "Mengembangkan simulasi dan rekap skor IKT seluruh pegawai yang berhak, lengkap dengan rincian dan alasan setiap skor per pegawai.",
+        "Menghadirkan pengaturan batas tanggal unggah dokumen SKP dan LHKASN/LHKPN yang dapat diubah langsung dari sistem tanpa mengubah kode program.",
+        "Mengintegrasikan data kepanitiaan dari API e-office, lengkap dengan verifikasi oleh atasan dan konversi otomatis menjadi poin capaian kinerja."
+      ]
+    },
+    {
+      "jabatan": "Pengolah Data dan Informasi (Sistem Informasi)",
+      "instansi": "Direktorat Sumber Daya Manusia, Universitas Negeri Surabaya",
+      "mulai": "Mei 2023",
+      "selesai": "Januari 2025",
+      "lokasi": "Surabaya, Indonesia",
+      "poin": [
+        "Mengembangkan dan memelihara aplikasi kepegawaian Direktorat SDM berbasis PHP (CodeIgniter 3) dan MySQL.",
+        "Mengelola dan mengolah data kepegawaian untuk kebutuhan layanan dan pelaporan Direktorat SDM."
+      ]
+    },
+    {
+      "jabatan": "Tenaga IT",
+      "instansi": "Direktorat Sumber Daya Manusia, Universitas Negeri Surabaya",
+      "mulai": "November 2020",
+      "selesai": "April 2023",
+      "lokasi": "Surabaya, Indonesia",
+      "poin": [
+        "Memberikan dukungan teknologi informasi untuk layanan kepegawaian Direktorat SDM."
+      ]
+    }
+  ],
+  "pendidikan": [
+    {
+      "gelar": "Magister Teknik Informatika (M.Kom.)",
+      "institusi": "Institut Teknologi Sepuluh Nopember (ITS)",
+      "waktu": "Lulus Agustus 2025",
+      "lokasi": "Surabaya, Indonesia",
+      "nilai": "",
+      "poin": []
+    },
+    {
+      "gelar": "Sarjana Terapan Teknik Informatika (S.Tr.Kom.)",
+      "institusi": "Politeknik Negeri Malang, Jurusan Teknologi Informasi",
+      "waktu": "Program Diploma IV",
+      "lokasi": "Malang, Indonesia",
+      "nilai": "",
+      "poin": []
+    }
+  ],
+  "publikasi_profil": {
+    "tautan": "",
+    "keterangan": ""
+  },
+  "publikasi": [],
+  "keahlian": [
+    {
+      "kategori": "Pengembangan Backend",
+      "daftar": [
+        "PHP",
+        "CodeIgniter 3",
+        "REST API"
+      ]
+    },
+    {
+      "kategori": "Pengembangan Frontend",
+      "daftar": [
+        "JavaScript",
+        "jQuery",
+        "HTML5",
+        "CSS3",
+        "Bootstrap 5",
+        "DataTables"
+      ]
+    },
+    {
+      "kategori": "Basis Data",
+      "daftar": [
+        "MySQL",
+        "MariaDB",
+        "Stored Procedure",
+        "Perancangan Skema & Indeks"
+      ]
+    },
+    {
+      "kategori": "Alat & Kolaborasi",
+      "daftar": [
+        "Git",
+        "GitHub"
+      ]
+    },
+    {
+      "kategori": "Bidang Keahlian",
+      "daftar": [
+        "Sistem Informasi Kepegawaian",
+        "Penilaian Kinerja Pegawai (SKP, IKT)",
+        "Arsip Dokumen Digital"
+      ]
+    }
+  ],
+  "sertifikasi": [
+    {
+      "nama": "Pelatihan Pengelolaan Sumber Daya Manusia di Lingkungan Universitas Negeri Surabaya",
+      "penerbit": "Subdirektorat Sumber Daya Manusia, Universitas Negeri Surabaya",
+      "keterangan": "2023, Aston Sidoarjo City Hotel & Conference Center"
+    }
+  ],
+  "pencapaian": [],
+  "organisasi": []
+}
